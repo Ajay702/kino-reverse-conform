@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+.DS_Store
+# large, rebuilt by `npm run library` / `npm run edits` (source film is downloaded by tools/make-library.ts)
+data/source/*.webm
+data/library/*.mp4
+data/cache
+data/edits
+*.log

@@ -1,0 +1,692 @@
+{
+ "OTIO_SCHEMA": "Timeline.1",
+ "name": "E015",
+ "global_start_time": {
+  "OTIO_SCHEMA": "RationalTime.1",
+  "rate": 24,
+  "value": 0
+ },
+ "metadata": {
+  "conform": {
+   "width": 426,
+   "height": 190
+  }
+ },
+ "tracks": {
+  "OTIO_SCHEMA": "Stack.1",
+  "name": "tracks",
+  "source_range": null,
+  "effects": [],
+  "markers": [],
+  "enabled": true,
+  "metadata": {},
+  "children": [
+   {
+    "OTIO_SCHEMA": "Track.1",
+    "name": "V1",
+    "kind": "Video",
+    "source_range": null,
+    "effects": [],
+    "markers": [],
+    "enabled": true,
+    "metadata": {},
+    "children": [
+     {
+      "OTIO_SCHEMA": "Clip.2",
+      "name": "A008",
+      "source_range": {
+       "OTIO_SCHEMA": "TimeRange.1",
+       "start_time": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 141
+       },
+       "duration": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 111
+       }
+      },
+      "media_references": {
+       "DEFAULT_MEDIA": {
+        "OTIO_SCHEMA": "ExternalReference.1",
+        "name": "A008",
+        "target_url": "data/library/A008_tos.mp4",
+        "available_range": {
+         "OTIO_SCHEMA": "TimeRange.1",
+         "start_time": {
+          "OTIO_SCHEMA": "RationalTime.1",
+          "rate": 24,
+          "value": 0
+         },
+         "duration": {
+          "OTIO_SCHEMA": "RationalTime.1",
+          "rate": 24,
+          "value": 644
+         }
+        },
+        "metadata": {}
+       }
+      },
+      "active_media_reference_key": "DEFAULT_MEDIA",
+      "effects": [
+       {
+        "OTIO_SCHEMA": "LinearTimeWarp.1",
+        "name": "Retime",
+        "effect_name": "LinearTimeWarp",
+        "time_scalar": 1.9362,
+        "metadata": {}
+       }
+      ],
+      "markers": [],
+      "enabled": true,
+      "metadata": {
+       "conform": {
+        "status": "matched",
+        "confidence": 1,
+        "speed": 1.9362,
+        "crop": {
+         "x": 0,
+         "y": 0,
+         "w": 1,
+         "h": 1
+        },
+        "render_range": [
+         0,
+         111
+        ]
+       }
+      }
+     },
+     {
+      "OTIO_SCHEMA": "Clip.2",
+      "name": "A008",
+      "source_range": {
+       "OTIO_SCHEMA": "TimeRange.1",
+       "start_time": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 97
+       },
+       "duration": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 16
+       }
+      },
+      "media_references": {
+       "DEFAULT_MEDIA": {
+        "OTIO_SCHEMA": "ExternalReference.1",
+        "name": "A008",
+        "target_url": "data/library/A008_tos.mp4",
+        "available_range": {
+         "OTIO_SCHEMA": "TimeRange.1",
+         "start_time": {
+          "OTIO_SCHEMA": "RationalTime.1",
+          "rate": 24,
+          "value": 0
+         },
+         "duration": {
+          "OTIO_SCHEMA": "RationalTime.1",
+          "rate": 24,
+          "value": 644
+         }
+        },
+        "metadata": {}
+       }
+      },
+      "active_media_reference_key": "DEFAULT_MEDIA",
+      "effects": [
+       {
+        "OTIO_SCHEMA": "LinearTimeWarp.1",
+        "name": "Retime",
+        "effect_name": "LinearTimeWarp",
+        "time_scalar": 0.695,
+        "metadata": {}
+       }
+      ],
+      "markers": [],
+      "enabled": true,
+      "metadata": {
+       "conform": {
+        "status": "matched",
+        "confidence": 1,
+        "speed": 0.695,
+        "crop": {
+         "x": 0,
+         "y": 0,
+         "w": 1,
+         "h": 1
+        },
+        "render_range": [
+         111,
+         127
+        ]
+       }
+      }
+     },
+     {
+      "OTIO_SCHEMA": "Clip.2",
+      "name": "A021",
+      "source_range": {
+       "OTIO_SCHEMA": "TimeRange.1",
+       "start_time": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 447
+       },
+       "duration": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 77
+       }
+      },
+      "media_references": {
+       "DEFAULT_MEDIA": {
+        "OTIO_SCHEMA": "ExternalReference.1",
+        "name": "A021",
+        "target_url": "data/library/A021_tos.mp4",
+        "available_range": {
+         "OTIO_SCHEMA": "TimeRange.1",
+         "start_time": {
+          "OTIO_SCHEMA": "RationalTime.1",
+          "rate": 24,
+          "value": 0
+         },
+         "duration": {
+          "OTIO_SCHEMA": "RationalTime.1",
+          "rate": 24,
+          "value": 564
+         }
+        },
+        "metadata": {}
+       }
+      },
+      "active_media_reference_key": "DEFAULT_MEDIA",
+      "effects": [],
+      "markers": [],
+      "enabled": true,
+      "metadata": {
+       "conform": {
+        "status": "matched",
+        "confidence": 1,
+        "speed": 1,
+        "crop": {
+         "x": 0,
+         "y": 0,
+         "w": 1,
+         "h": 1
+        },
+        "render_range": [
+         127,
+         204
+        ]
+       }
+      }
+     },
+     {
+      "OTIO_SCHEMA": "Clip.2",
+      "name": "A003",
+      "source_range": {
+       "OTIO_SCHEMA": "TimeRange.1",
+       "start_time": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 97
+       },
+       "duration": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 20
+       }
+      },
+      "media_references": {
+       "DEFAULT_MEDIA": {
+        "OTIO_SCHEMA": "ExternalReference.1",
+        "name": "A003",
+        "target_url": "data/library/A003_tos.mp4",
+        "available_range": {
+         "OTIO_SCHEMA": "TimeRange.1",
+         "start_time": {
+          "OTIO_SCHEMA": "RationalTime.1",
+          "rate": 24,
+          "value": 0
+         },
+         "duration": {
+          "OTIO_SCHEMA": "RationalTime.1",
+          "rate": 24,
+          "value": 459
+         }
+        },
+        "metadata": {}
+       }
+      },
+      "active_media_reference_key": "DEFAULT_MEDIA",
+      "effects": [
+       {
+        "OTIO_SCHEMA": "LinearTimeWarp.1",
+        "name": "Retime",
+        "effect_name": "LinearTimeWarp",
+        "time_scalar": 0.737,
+        "metadata": {}
+       }
+      ],
+      "markers": [],
+      "enabled": true,
+      "metadata": {
+       "conform": {
+        "status": "matched",
+        "confidence": 1,
+        "speed": 0.737,
+        "crop": {
+         "x": 0,
+         "y": 0,
+         "w": 1,
+         "h": 1
+        },
+        "render_range": [
+         204,
+         224
+        ]
+       }
+      }
+     },
+     {
+      "OTIO_SCHEMA": "Clip.2",
+      "name": "A019",
+      "source_range": {
+       "OTIO_SCHEMA": "TimeRange.1",
+       "start_time": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 112
+       },
+       "duration": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 16
+       }
+      },
+      "media_references": {
+       "DEFAULT_MEDIA": {
+        "OTIO_SCHEMA": "ExternalReference.1",
+        "name": "A019",
+        "target_url": "data/library/A019_tos.mp4",
+        "available_range": {
+         "OTIO_SCHEMA": "TimeRange.1",
+         "start_time": {
+          "OTIO_SCHEMA": "RationalTime.1",
+          "rate": 24,
+          "value": 0
+         },
+         "duration": {
+          "OTIO_SCHEMA": "RationalTime.1",
+          "rate": 24,
+          "value": 507
+         }
+        },
+        "metadata": {}
+       }
+      },
+      "active_media_reference_key": "DEFAULT_MEDIA",
+      "effects": [
+       {
+        "OTIO_SCHEMA": "LinearTimeWarp.1",
+        "name": "Retime",
+        "effect_name": "LinearTimeWarp",
+        "time_scalar": 0.94,
+        "metadata": {}
+       }
+      ],
+      "markers": [],
+      "enabled": true,
+      "metadata": {
+       "conform": {
+        "status": "matched",
+        "confidence": 1,
+        "speed": 0.94,
+        "crop": {
+         "x": 0,
+         "y": 0,
+         "w": 1,
+         "h": 1
+        },
+        "render_range": [
+         224,
+         240
+        ]
+       }
+      }
+     },
+     {
+      "OTIO_SCHEMA": "Clip.2",
+      "name": "A019",
+      "source_range": {
+       "OTIO_SCHEMA": "TimeRange.1",
+       "start_time": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 257
+       },
+       "duration": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 98
+       }
+      },
+      "media_references": {
+       "DEFAULT_MEDIA": {
+        "OTIO_SCHEMA": "ExternalReference.1",
+        "name": "A019",
+        "target_url": "data/library/A019_tos.mp4",
+        "available_range": {
+         "OTIO_SCHEMA": "TimeRange.1",
+         "start_time": {
+          "OTIO_SCHEMA": "RationalTime.1",
+          "rate": 24,
+          "value": 0
+         },
+         "duration": {
+          "OTIO_SCHEMA": "RationalTime.1",
+          "rate": 24,
+          "value": 507
+         }
+        },
+        "metadata": {}
+       }
+      },
+      "active_media_reference_key": "DEFAULT_MEDIA",
+      "effects": [
+       {
+        "OTIO_SCHEMA": "LinearTimeWarp.1",
+        "name": "Retime",
+        "effect_name": "LinearTimeWarp",
+        "time_scalar": 1.2491,
+        "metadata": {}
+       }
+      ],
+      "markers": [],
+      "enabled": true,
+      "metadata": {
+       "conform": {
+        "status": "matched",
+        "confidence": 1,
+        "speed": 1.2491,
+        "crop": {
+         "x": 0,
+         "y": 0,
+         "w": 1,
+         "h": 1
+        },
+        "render_range": [
+         240,
+         338
+        ]
+       }
+      }
+     },
+     {
+      "OTIO_SCHEMA": "Clip.2",
+      "name": "A025",
+      "source_range": {
+       "OTIO_SCHEMA": "TimeRange.1",
+       "start_time": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 287
+       },
+       "duration": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 11
+       }
+      },
+      "media_references": {
+       "DEFAULT_MEDIA": {
+        "OTIO_SCHEMA": "ExternalReference.1",
+        "name": "A025",
+        "target_url": "data/library/A025_tos.mp4",
+        "available_range": {
+         "OTIO_SCHEMA": "TimeRange.1",
+         "start_time": {
+          "OTIO_SCHEMA": "RationalTime.1",
+          "rate": 24,
+          "value": 0
+         },
+         "duration": {
+          "OTIO_SCHEMA": "RationalTime.1",
+          "rate": 24,
+          "value": 380
+         }
+        },
+        "metadata": {}
+       }
+      },
+      "active_media_reference_key": "DEFAULT_MEDIA",
+      "effects": [
+       {
+        "OTIO_SCHEMA": "LinearTimeWarp.1",
+        "name": "Retime",
+        "effect_name": "LinearTimeWarp",
+        "time_scalar": 1.18,
+        "metadata": {}
+       }
+      ],
+      "markers": [],
+      "enabled": true,
+      "metadata": {
+       "conform": {
+        "status": "matched",
+        "confidence": 0.958,
+        "speed": 1.18,
+        "crop": {
+         "x": 0,
+         "y": 0,
+         "w": 1,
+         "h": 1
+        },
+        "render_range": [
+         338,
+         349
+        ]
+       }
+      }
+     },
+     {
+      "OTIO_SCHEMA": "Clip.2",
+      "name": "A031",
+      "source_range": {
+       "OTIO_SCHEMA": "TimeRange.1",
+       "start_time": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 246
+       },
+       "duration": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 13
+       }
+      },
+      "media_references": {
+       "DEFAULT_MEDIA": {
+        "OTIO_SCHEMA": "ExternalReference.1",
+        "name": "A031",
+        "target_url": "data/library/A031_tos.mp4",
+        "available_range": {
+         "OTIO_SCHEMA": "TimeRange.1",
+         "start_time": {
+          "OTIO_SCHEMA": "RationalTime.1",
+          "rate": 24,
+          "value": 0
+         },
+         "duration": {
+          "OTIO_SCHEMA": "RationalTime.1",
+          "rate": 24,
+          "value": 308
+         }
+        },
+        "metadata": {}
+       }
+      },
+      "active_media_reference_key": "DEFAULT_MEDIA",
+      "effects": [],
+      "markers": [],
+      "enabled": true,
+      "metadata": {
+       "conform": {
+        "status": "matched",
+        "confidence": 1,
+        "speed": 1,
+        "crop": {
+         "x": 0,
+         "y": 0,
+         "w": 1,
+         "h": 1
+        },
+        "render_range": [
+         349,
+         362
+        ]
+       }
+      }
+     },
+     {
+      "OTIO_SCHEMA": "Clip.2",
+      "name": "A017",
+      "source_range": {
+       "OTIO_SCHEMA": "TimeRange.1",
+       "start_time": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 84
+       },
+       "duration": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 9
+       }
+      },
+      "media_references": {
+       "DEFAULT_MEDIA": {
+        "OTIO_SCHEMA": "ExternalReference.1",
+        "name": "A017",
+        "target_url": "data/library/A017_tos.mp4",
+        "available_range": {
+         "OTIO_SCHEMA": "TimeRange.1",
+         "start_time": {
+          "OTIO_SCHEMA": "RationalTime.1",
+          "rate": 24,
+          "value": 0
+         },
+         "duration": {
+          "OTIO_SCHEMA": "RationalTime.1",
+          "rate": 24,
+          "value": 631
+         }
+        },
+        "metadata": {}
+       }
+      },
+      "active_media_reference_key": "DEFAULT_MEDIA",
+      "effects": [
+       {
+        "OTIO_SCHEMA": "LinearTimeWarp.1",
+        "name": "Retime",
+        "effect_name": "LinearTimeWarp",
+        "time_scalar": 0.56,
+        "metadata": {}
+       }
+      ],
+      "markers": [],
+      "enabled": true,
+      "metadata": {
+       "conform": {
+        "status": "matched",
+        "confidence": 0.875,
+        "speed": 0.56,
+        "crop": {
+         "x": 0,
+         "y": 0,
+         "w": 1,
+         "h": 1
+        },
+        "render_range": [
+         362,
+         371
+        ]
+       }
+      }
+     },
+     {
+      "OTIO_SCHEMA": "Clip.2",
+      "name": "A010",
+      "source_range": {
+       "OTIO_SCHEMA": "TimeRange.1",
+       "start_time": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 88
+       },
+       "duration": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 11
+       }
+      },
+      "media_references": {
+       "DEFAULT_MEDIA": {
+        "OTIO_SCHEMA": "ExternalReference.1",
+        "name": "A010",
+        "target_url": "data/library/A010_tos.mp4",
+        "available_range": {
+         "OTIO_SCHEMA": "TimeRange.1",
+         "start_time": {
+          "OTIO_SCHEMA": "RationalTime.1",
+          "rate": 24,
+          "value": 0
+         },
+         "duration": {
+          "OTIO_SCHEMA": "RationalTime.1",
+          "rate": 24,
+          "value": 153
+         }
+        },
+        "metadata": {}
+       }
+      },
+      "active_media_reference_key": "DEFAULT_MEDIA",
+      "effects": [
+       {
+        "OTIO_SCHEMA": "LinearTimeWarp.1",
+        "name": "Retime",
+        "effect_name": "LinearTimeWarp",
+        "time_scalar": 1.008,
+        "metadata": {}
+       }
+      ],
+      "markers": [],
+      "enabled": true,
+      "metadata": {
+       "conform": {
+        "status": "matched",
+        "confidence": 0.958,
+        "speed": 1.008,
+        "crop": {
+         "x": 0.0025,
+         "y": 0,
+         "w": 0.995,
+         "h": 1
+        },
+        "render_range": [
+         371,
+         382
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

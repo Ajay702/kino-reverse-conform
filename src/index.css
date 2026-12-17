@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@import "@fontsource/ibm-plex-sans/400.css";
+@import "@fontsource/ibm-plex-sans/500.css";
+@import "@fontsource/ibm-plex-sans/600.css";
+@import "@fontsource/ibm-plex-mono/400.css";
+@import "@fontsource/ibm-plex-mono/500.css";
+
+@theme {
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --color-ink: #1b1b1a;
+  --color-muted: #5f5d58;
+  --color-faint: #8a877f;
+  --color-line: #e3e0da;
+  --color-paper: #f6f5f1;
+  --color-canvas: #fcfbf9;
+  --color-accent: #0f5f5a;
+  --color-accent-strong: #0b4a46;
+  --color-accent-soft: #e3efed;
+  --color-miss: #b3261e;
+  --color-miss-soft: #fbeceb;
+}
+
+html { background: var(--color-canvas); color: var(--color-ink); }
+body { font-family: var(--font-sans); font-size: 15px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+a { color: var(--color-accent); text-underline-offset: 3px; }
+a:hover { text-decoration: underline; }
+::selection { background: var(--color-accent-soft); }

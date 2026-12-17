@@ -1,0 +1,214 @@
+{
+  "fps": 24,
+  "source": "Tears of Steel (CC BY 3.0, Blender Foundation | mango.blender.org), Wikimedia Commons 240p VP9 transcode",
+  "width": 426,
+  "height": 190,
+  "heldOutSeconds": [
+    [
+      150,
+      172
+    ],
+    [
+      468,
+      490
+    ],
+    [
+      588,
+      606
+    ]
+  ],
+  "clips": [
+    {
+      "id": "A001",
+      "file": "data/library/A001_tos.mp4",
+      "filmStart": 192,
+      "frames": 400
+    },
+    {
+      "id": "A002",
+      "file": "data/library/A002_tos.mp4",
+      "filmStart": 511,
+      "frames": 402
+    },
+    {
+      "id": "A003",
+      "file": "data/library/A003_tos.mp4",
+      "filmStart": 869,
+      "frames": 459
+    },
+    {
+      "id": "A004",
+      "file": "data/library/A004_tos.mp4",
+      "filmStart": 1328,
+      "frames": 377
+    },
+    {
+      "id": "A005",
+      "file": "data/library/A005_tos.mp4",
+      "filmStart": 1705,
+      "frames": 497
+    },
+    {
+      "id": "A006",
+      "file": "data/library/A006_tos.mp4",
+      "filmStart": 1946,
+      "frames": 366
+    },
+    {
+      "id": "A007",
+      "file": "data/library/A007_tos.mp4",
+      "filmStart": 2158,
+      "frames": 388
+    },
+    {
+      "id": "A008",
+      "file": "data/library/A008_tos.mp4",
+      "filmStart": 2461,
+      "frames": 644
+    },
+    {
+      "id": "A009",
+      "file": "data/library/A009_tos.mp4",
+      "filmStart": 3105,
+      "frames": 342
+    },
+    {
+      "id": "A010",
+      "file": "data/library/A010_tos.mp4",
+      "filmStart": 3447,
+      "frames": 153
+    },
+    {
+      "id": "A011",
+      "file": "data/library/A011_tos.mp4",
+      "filmStart": 3494,
+      "frames": 247
+    },
+    {
+      "id": "A012",
+      "file": "data/library/A012_tos.mp4",
+      "filmStart": 4128,
+      "frames": 568
+    },
+    {
+      "id": "A013",
+      "file": "data/library/A013_tos.mp4",
+      "filmStart": 4273,
+      "frames": 276
+    },
+    {
+      "id": "A014",
+      "file": "data/library/A014_tos.mp4",
+      "filmStart": 4696,
+      "frames": 296
+    },
+    {
+      "id": "A015",
+      "file": "data/library/A015_tos.mp4",
+      "filmStart": 4946,
+      "frames": 515
+    },
+    {
+      "id": "A016",
+      "file": "data/library/A016_tos.mp4",
+      "filmStart": 5347,
+      "frames": 653
+    },
+    {
+      "id": "A017",
+      "file": "data/library/A017_tos.mp4",
+      "filmStart": 6000,
+      "frames": 631
+    },
+    {
+      "id": "A018",
+      "file": "data/library/A018_tos.mp4",
+      "filmStart": 6631,
+      "frames": 558
+    },
+    {
+      "id": "A019",
+      "file": "data/library/A019_tos.mp4",
+      "filmStart": 7112,
+      "frames": 507
+    },
+    {
+      "id": "A020",
+      "file": "data/library/A020_tos.mp4",
+      "filmStart": 7571,
+      "frames": 404
+    },
+    {
+      "id": "A021",
+      "file": "data/library/A021_tos.mp4",
+      "filmStart": 7931,
+      "frames": 564
+    },
+    {
+      "id": "A022",
+      "file": "data/library/A022_tos.mp4",
+      "filmStart": 8470,
+      "frames": 397
+    },
+    {
+      "id": "A023",
+      "file": "data/library/A023_tos.mp4",
+      "filmStart": 8867,
+      "frames": 769
+    },
+    {
+      "id": "A024",
+      "file": "data/library/A024_tos.mp4",
+      "filmStart": 9578,
+      "frames": 612
+    },
+    {
+      "id": "A025",
+      "file": "data/library/A025_tos.mp4",
+      "filmStart": 10132,
+      "frames": 380
+    },
+    {
+      "id": "A026",
+      "file": "data/library/A026_tos.mp4",
+      "filmStart": 10444,
+      "frames": 463
+    },
+    {
+      "id": "A027",
+      "file": "data/library/A027_tos.mp4",
+      "filmStart": 10833,
+      "frames": 399
+    },
+    {
+      "id": "A028",
+      "file": "data/library/A028_tos.mp4",
+      "filmStart": 11760,
+      "frames": 710
+    },
+    {
+      "id": "A029",
+      "file": "data/library/A029_tos.mp4",
+      "filmStart": 12362,
+      "frames": 776
+    },
+    {
+      "id": "A030",
+      "file": "data/library/A030_tos.mp4",
+      "filmStart": 13138,
+      "frames": 666
+    },
+    {
+      "id": "A031",
+      "file": "data/library/A031_tos.mp4",
+      "filmStart": 13804,
+      "frames": 308
+    },
+    {
+      "id": "A032",
+      "file": "data/library/A032_tos.mp4",
+      "filmStart": 14544,
+      "frames": 312
+    }
+  ]
+}

@@ -1,0 +1,1608 @@
+{
+ "headline": {
+  "edits": 18,
+  "frames": 20738,
+  "engineFrameAccuracy": {
+   "rate": 0.9759234988592786,
+   "ci": [
+    0.9586454899610428,
+    0.9891182514477863
+   ],
+   "frames": 20601
+  },
+  "b0FrameAccuracy": {
+   "rate": 0.3235765254113878,
+   "ci": [
+    0.2231942253453798,
+    0.43313749797876355
+   ],
+   "frames": 20601
+  },
+  "engineSegments": {
+   "k": 367,
+   "n": 396,
+   "rate": 0.9267676767676768,
+   "ci": [
+    0.8968045086132477,
+    0.9485302439487668
+   ]
+  },
+  "b0Segments": {
+   "k": 93,
+   "n": 396,
+   "rate": 0.23484848484848486,
+   "ci": [
+    0.1957671581237341,
+    0.2790248595152509
+   ]
+  },
+  "engineInPoint": {
+   "median": 0,
+   "p95": 1,
+   "exact": 326,
+   "within1": 360,
+   "n": 367
+  },
+  "b0InPoint": {
+   "median": 0,
+   "p95": 1,
+   "exact": 56,
+   "within1": 93,
+   "n": 93
+  },
+  "engineBoundaryF1": 0.9779507133592736,
+  "b0BoundaryF1": 0.6254635352286775,
+  "engineSlugs": {
+   "k": 10,
+   "n": 10,
+   "rate": 1,
+   "ci": [
+    0.7224598312333834,
+    1
+   ]
+  },
+  "b0Slugs": {
+   "k": 0,
+   "n": 10,
+   "rate": 0,
+   "ci": [
+    0,
+    0.2775401687666166
+   ]
+  },
+  "engineSecPerMin": 57.79375190271771
+ },
+ "engine": {
+  "edits": 18,
+  "frameAccuracyMatched": {
+   "rate": 0.9759234988592786,
+   "ci": [
+    0.9586454899610428,
+    0.9891182514477863
+   ],
+   "frames": 20601
+  },
+  "frameAccuracyAll": {
+   "rate": 0.9760825537660334,
+   "ci": [
+    0.959074299634592,
+    0.9891978609625669
+   ],
+   "frames": 20738
+  },
+  "segmentsIdentified": {
+   "k": 367,
+   "n": 396,
+   "rate": 0.9267676767676768,
+   "ci": [
+    0.8968045086132477,
+    0.9485302439487668
+   ]
+  },
+  "strictClip": {
+   "k": 346,
+   "n": 396,
+   "rate": 0.8737373737373737,
+   "ci": [
+    0.837392487695165,
+    0.9029006683946463
+   ]
+  },
+  "inPointError": {
+   "median": 0,
+   "p95": 1,
+   "exact": 326,
+   "within1": 360,
+   "n": 367
+  },
+  "speedError": {
+   "median": 0.018899999999999917,
+   "p95": 0.252,
+   "n": 100
+  },
+  "boundaries": {
+   "precision": 0.9843342036553525,
+   "recall": 0.9716494845360825,
+   "f1": 0.9779507133592736,
+   "truth": 388,
+   "predicted": 383,
+   "hits": 377
+  },
+  "slugsLeftUnlinked": {
+   "k": 10,
+   "n": 10,
+   "rate": 1,
+   "ci": [
+    0.7224598312333834,
+    1
+   ]
+  },
+  "unmatchedFrames": {
+   "truth": 137,
+   "correct": 137,
+   "falselyLinked": 0
+  },
+  "unmatchedFlagPrecision": {
+   "k": 137,
+   "n": 223,
+   "rate": 0.6143497757847534
+  },
+  "secondsPerRenderMinute": 57.79375190271771,
+  "byTag": {
+   "reencode": {
+    "frames": 20601,
+    "correct": 20105,
+    "rate": 0.9759234988592786,
+    "ci": [
+     0.9586454899610428,
+     0.9891182514477863
+    ]
+   },
+   "up": {
+    "frames": 3095,
+    "correct": 3068,
+    "rate": 0.9912762520193861,
+    "ci": [
+     0.9822707125809751,
+     1
+    ]
+   },
+   "short": {
+    "frames": 1965,
+    "correct": 1735,
+    "rate": 0.8829516539440203,
+    "ci": [
+     0.8072364316905801,
+     0.9422918384171476
+    ]
+   },
+   "down": {
+    "frames": 7050,
+    "correct": 6794,
+    "rate": 0.9636879432624114,
+    "ci": [
+     0.9204990570143624,
+     0.9962253193960511
+    ]
+   },
+   "grade": {
+    "frames": 6146,
+    "correct": 6000,
+    "rate": 0.9762447120078099,
+    "ci": [
+     0.9581887291356801,
+     0.9927364598136744
+    ]
+   },
+   "caption": {
+    "frames": 2551,
+    "correct": 2461,
+    "rate": 0.964719717757742,
+    "ci": [
+     0.8913043478260869,
+     0.9993174061433447
+    ]
+   },
+   "same": {
+    "frames": 7753,
+    "correct": 7599,
+    "rate": 0.9801367212691862,
+    "ci": [
+     0.9588489637691964,
+     0.9930822444273636
+    ]
+   },
+   "crop": {
+    "frames": 4125,
+    "correct": 3874,
+    "rate": 0.9391515151515152,
+    "ci": [
+     0.8803813038130381,
+     0.9815554287887431
+    ]
+   },
+   "wide": {
+    "frames": 1704,
+    "correct": 1666,
+    "rate": 0.9776995305164319,
+    "ci": [
+     0.9776995305164319,
+     0.9776995305164319
+    ]
+   },
+   "reframe": {
+    "frames": 2703,
+    "correct": 2644,
+    "rate": 0.9781724010358861,
+    "ci": [
+     0.9776995305164319,
+     0.978978978978979
+    ]
+   },
+   "retime": {
+    "frames": 1790,
+    "correct": 1697,
+    "rate": 0.9480446927374302,
+    "ci": [
+     0.8902589395807645,
+     0.9984095427435388
+    ]
+   },
+   "dissolve": {
+    "frames": 1881,
+    "correct": 1801,
+    "rate": 0.9574694311536417,
+    "ci": [
+     0.8910963944076526,
+     0.9912280701754386
+    ]
+   },
+   "slug": {
+    "frames": 137,
+    "correct": 137,
+    "rate": 1,
+    "ci": [
+     1,
+     1
+    ]
+   },
+   "title": {
+    "frames": 35,
+    "correct": 35,
+    "rate": 1,
+    "ci": [
+     1,
+     1
+    ]
+   },
+   "generated": {
+    "frames": 47,
+    "correct": 47,
+    "rate": 1,
+    "ci": [
+     1,
+     1
+    ]
+   },
+   "unknown_stock": {
+    "frames": 20,
+    "correct": 20,
+    "rate": 1,
+    "ci": [
+     1,
+     1
+    ]
+   },
+   "black": {
+    "frames": 35,
+    "correct": 35,
+    "rate": 1,
+    "ci": [
+     1,
+     1
+    ]
+   },
+   "vertical": {
+    "frames": 999,
+    "correct": 978,
+    "rate": 0.978978978978979,
+    "ci": [
+     0.978978978978979,
+     0.978978978978979
+    ]
+   }
+  }
+ },
+ "b0": {
+  "edits": 18,
+  "frameAccuracyMatched": {
+   "rate": 0.3235765254113878,
+   "ci": [
+    0.2231942253453798,
+    0.43313749797876355
+   ],
+   "frames": 20601
+  },
+  "frameAccuracyAll": {
+   "rate": 0.3214389044266564,
+   "ci": [
+    0.2215727268848402,
+    0.4292155531853001
+   ],
+   "frames": 20738
+  },
+  "segmentsIdentified": {
+   "k": 93,
+   "n": 396,
+   "rate": 0.23484848484848486,
+   "ci": [
+    0.1957671581237341,
+    0.2790248595152509
+   ]
+  },
+  "strictClip": {
+   "k": 83,
+   "n": 396,
+   "rate": 0.20959595959595959,
+   "ci": [
+    0.17239277277110648,
+    0.2523794370239723
+   ]
+  },
+  "inPointError": {
+   "median": 0,
+   "p95": 1,
+   "exact": 56,
+   "within1": 93,
+   "n": 93
+  },
+  "speedError": {
+   "median": null,
+   "p95": null,
+   "n": 0
+  },
+  "boundaries": {
+   "precision": 0.6009501187648456,
+   "recall": 0.6520618556701031,
+   "f1": 0.6254635352286775,
+   "truth": 388,
+   "predicted": 421,
+   "hits": 253
+  },
+  "slugsLeftUnlinked": {
+   "k": 0,
+   "n": 10,
+   "rate": 0,
+   "ci": [
+    0,
+    0.2775401687666166
+   ]
+  },
+  "unmatchedFrames": {
+   "truth": 137,
+   "correct": 0,
+   "falselyLinked": 137
+  },
+  "unmatchedFlagPrecision": {
+   "k": 0,
+   "n": 2458,
+   "rate": 0
+  },
+  "secondsPerRenderMinute": 12.570783089933457,
+  "byTag": {
+   "reencode": {
+    "frames": 20601,
+    "correct": 6666,
+    "rate": 0.3235765254113878,
+    "ci": [
+     0.2231942253453798,
+     0.43313749797876355
+    ]
+   },
+   "up": {
+    "frames": 3095,
+    "correct": 1735,
+    "rate": 0.5605815831987075,
+    "ci": [
+     0.48153967007069914,
+     0.6208660075008524
+    ]
+   },
+   "short": {
+    "frames": 1965,
+    "correct": 399,
+    "rate": 0.20305343511450383,
+    "ci": [
+     0.12494651262302096,
+     0.28421052631578947
+    ]
+   },
+   "down": {
+    "frames": 7050,
+    "correct": 2565,
+    "rate": 0.3638297872340426,
+    "ci": [
+     0.24704036514049352,
+     0.46215745976511524
+    ]
+   },
+   "grade": {
+    "frames": 6146,
+    "correct": 2125,
+    "rate": 0.34575333550276605,
+    "ci": [
+     0.24064268760270222,
+     0.413814306210289
+    ]
+   },
+   "caption": {
+    "frames": 2551,
+    "correct": 808,
+    "rate": 0.3167385339082713,
+    "ci": [
+     0.13996316758747698,
+     0.4477815699658703
+    ]
+   },
+   "same": {
+    "frames": 7753,
+    "correct": 2257,
+    "rate": 0.2911131175029021,
+    "ci": [
+     0.11975955610357583,
+     0.48199292973928415
+    ]
+   },
+   "crop": {
+    "frames": 4125,
+    "correct": 29,
+    "rate": 0.00703030303030303,
+    "ci": [
+     0.0003613369467028004,
+     0.021862702229995628
+    ]
+   },
+   "wide": {
+    "frames": 1704,
+    "correct": 109,
+    "rate": 0.06396713615023474,
+    "ci": [
+     0.06396713615023474,
+     0.06396713615023474
+    ]
+   },
+   "reframe": {
+    "frames": 2703,
+    "correct": 109,
+    "rate": 0.040325564187939325,
+    "ci": [
+     0,
+     0.06396713615023474
+    ]
+   },
+   "retime": {
+    "frames": 1790,
+    "correct": 238,
+    "rate": 0.1329608938547486,
+    "ci": [
+     0.10756123535676251,
+     0.19272727272727272
+    ]
+   },
+   "dissolve": {
+    "frames": 1881,
+    "correct": 1055,
+    "rate": 0.5608718766613503,
+    "ci": [
+     0.36644591611479027,
+     0.7002551020408163
+    ]
+   },
+   "slug": {
+    "frames": 137,
+    "correct": 0,
+    "rate": 0,
+    "ci": [
+     0,
+     0
+    ]
+   },
+   "title": {
+    "frames": 35,
+    "correct": 0,
+    "rate": 0,
+    "ci": [
+     0,
+     0
+    ]
+   },
+   "generated": {
+    "frames": 47,
+    "correct": 0,
+    "rate": 0,
+    "ci": [
+     0,
+     0
+    ]
+   },
+   "unknown_stock": {
+    "frames": 20,
+    "correct": 0,
+    "rate": 0,
+    "ci": [
+     0,
+     0
+    ]
+   },
+   "black": {
+    "frames": 35,
+    "correct": 0,
+    "rate": 0,
+    "ci": [
+     0,
+     0
+    ]
+   },
+   "vertical": {
+    "frames": 999,
+    "correct": 0,
+    "rate": 0,
+    "ci": [
+     0,
+     0
+    ]
+   }
+  }
+ },
+ "byFamily": [
+  {
+   "family": "reencode",
+   "edits": 2,
+   "engine": {
+    "rate": 0.9986120749479528,
+    "ci": [
+     0.9971870604781997,
+     1
+    ],
+    "frames": 1441
+   },
+   "b0": {
+    "rate": 0.5912560721721027,
+    "ci": [
+     0.5876712328767123,
+     0.5949367088607594
+    ],
+    "frames": 1441
+   },
+   "engineSegments": {
+    "k": 22,
+    "n": 22,
+    "rate": 1,
+    "ci": [
+     0.8513404742740388,
+     1
+    ]
+   },
+   "b0Segments": {
+    "k": 14,
+    "n": 22,
+    "rate": 0.6363636363636364,
+    "ci": [
+     0.4295134934371804,
+     0.802670272273921
+    ]
+   },
+   "engineInPoint": {
+    "median": 0,
+    "p95": 0,
+    "exact": 21,
+    "within1": 22,
+    "n": 22
+   }
+  },
+  {
+   "family": "grade",
+   "edits": 2,
+   "engine": {
+    "rate": 0.9794419970631424,
+    "ci": [
+     0.9653755868544601,
+     0.993533215755438
+    ],
+    "frames": 3405
+   },
+   "b0": {
+    "rate": 0.3935389133627019,
+    "ci": [
+     0.357981220657277,
+     0.42915931804820695
+    ],
+    "frames": 3405
+   },
+   "engineSegments": {
+    "k": 70,
+    "n": 73,
+    "rate": 0.958904109589041,
+    "ci": [
+     0.8859972266493555,
+     0.9859263147657112
+    ]
+   },
+   "b0Segments": {
+    "k": 26,
+    "n": 73,
+    "rate": 0.3561643835616438,
+    "ci": [
+     0.25604337400707256,
+     0.470667157788205
+    ]
+   },
+   "engineInPoint": {
+    "median": 0,
+    "p95": 1,
+    "exact": 60,
+    "within1": 70,
+    "n": 70
+   }
+  },
+  {
+   "family": "captions",
+   "edits": 2,
+   "engine": {
+    "rate": 0.9888712241653418,
+    "ci": [
+     0.9657980456026058,
+     1
+    ],
+    "frames": 1887
+   },
+   "b0": {
+    "rate": 0.3767885532591415,
+    "ci": [
+     0.15960912052117263,
+     0.48153967007069914
+    ],
+    "frames": 1887
+   },
+   "engineSegments": {
+    "k": 38,
+    "n": 39,
+    "rate": 0.9743589743589743,
+    "ci": [
+     0.8681871352137286,
+     0.9954594139347627
+    ]
+   },
+   "b0Segments": {
+    "k": 11,
+    "n": 39,
+    "rate": 0.28205128205128205,
+    "ci": [
+     0.16543325013943294,
+     0.43775617322477384
+    ]
+   },
+   "engineInPoint": {
+    "median": 0,
+    "p95": 1,
+    "exact": 33,
+    "within1": 38,
+    "n": 38
+   }
+  },
+  {
+   "family": "crop",
+   "edits": 2,
+   "engine": {
+    "rate": 0.9628968961826614,
+    "ci": [
+     0.9251824817518248,
+     0.987111892208553
+    ],
+    "frames": 2803
+   },
+   "b0": {
+    "rate": 0.06493043168034249,
+    "ci": [
+     0,
+     0.10661980082015231
+    ],
+    "frames": 2803
+   },
+   "engineSegments": {
+    "k": 45,
+    "n": 49,
+    "rate": 0.9183673469387755,
+    "ci": [
+     0.8081061295851387,
+     0.9677977037582878
+    ]
+   },
+   "b0Segments": {
+    "k": 4,
+    "n": 49,
+    "rate": 0.08163265306122448,
+    "ci": [
+     0.032202296241712225,
+     0.19189387041486136
+    ]
+   },
+   "engineInPoint": {
+    "median": 0,
+    "p95": 1,
+    "exact": 42,
+    "within1": 45,
+    "n": 45
+   }
+  },
+  {
+   "family": "reframe",
+   "edits": 2,
+   "engine": {
+    "rate": 0.9781724010358861,
+    "ci": [
+     0.9776995305164319,
+     0.978978978978979
+    ],
+    "frames": 2703
+   },
+   "b0": {
+    "rate": 0.040325564187939325,
+    "ci": [
+     0,
+     0.06396713615023474
+    ],
+    "frames": 2703
+   },
+   "engineSegments": {
+    "k": 54,
+    "n": 59,
+    "rate": 0.9152542372881356,
+    "ci": [
+     0.8164797538583944,
+     0.9632585086938003
+    ]
+   },
+   "b0Segments": {
+    "k": 3,
+    "n": 59,
+    "rate": 0.05084745762711865,
+    "ci": [
+     0.017442401159453308,
+     0.1391672332228667
+    ]
+   },
+   "engineInPoint": {
+    "median": 0,
+    "p95": 1,
+    "exact": 48,
+    "within1": 53,
+    "n": 54
+   }
+  },
+  {
+   "family": "retime",
+   "edits": 2,
+   "engine": {
+    "rate": 0.9971590909090909,
+    "ci": [
+     0.9908045977011494,
+     1
+    ],
+    "frames": 1408
+   },
+   "b0": {
+    "rate": 0.15056818181818182,
+    "ci": [
+     0.1264131551901336,
+     0.2045977011494253
+    ],
+    "frames": 1408
+   },
+   "engineSegments": {
+    "k": 22,
+    "n": 22,
+    "rate": 1,
+    "ci": [
+     0.8513404742740388,
+     1
+    ]
+   },
+   "b0Segments": {
+    "k": 0,
+    "n": 22,
+    "rate": 0,
+    "ci": [
+     1.3877787807814457e-17,
+     0.14865952572596125
+    ]
+   },
+   "engineInPoint": {
+    "median": 0,
+    "p95": 1,
+    "exact": 20,
+    "within1": 22,
+    "n": 22
+   }
+  },
+  {
+   "family": "dissolve",
+   "edits": 2,
+   "engine": {
+    "rate": 0.9886260236578708,
+    "ci": [
+     0.9825174825174825,
+     0.9907749077490775
+    ],
+    "frames": 2198
+   },
+   "b0": {
+    "rate": 0.607825295723385,
+    "ci": [
+     0.5836408364083641,
+     0.6765734265734266
+    ],
+    "frames": 2198
+   },
+   "engineSegments": {
+    "k": 42,
+    "n": 45,
+    "rate": 0.9333333333333333,
+    "ci": [
+     0.8214312561135918,
+     0.977068383537853
+    ]
+   },
+   "b0Segments": {
+    "k": 17,
+    "n": 45,
+    "rate": 0.37777777777777777,
+    "ci": [
+     0.25107885298349863,
+     0.5237032999353246
+    ]
+   },
+   "engineInPoint": {
+    "median": 0,
+    "p95": 0,
+    "exact": 40,
+    "within1": 42,
+    "n": 42
+   }
+  },
+  {
+   "family": "slugs",
+   "edits": 2,
+   "engine": {
+    "rate": 0.9975259772389906,
+    "ci": [
+     0.9968414403032217,
+     1
+    ],
+    "frames": 2021
+   },
+   "b0": {
+    "rate": 0.4764967837704107,
+    "ci": [
+     0.4718888186986734,
+     0.4931506849315068
+    ],
+    "frames": 2021
+   },
+   "engineSegments": {
+    "k": 25,
+    "n": 25,
+    "rate": 1,
+    "ci": [
+     0.8668035060468213,
+     1
+    ]
+   },
+   "b0Segments": {
+    "k": 10,
+    "n": 25,
+    "rate": 0.4,
+    "ci": [
+     0.23403057664190918,
+     0.5926087221487266
+    ]
+   },
+   "engineInPoint": {
+    "median": 0,
+    "p95": 0,
+    "exact": 24,
+    "within1": 24,
+    "n": 25
+   }
+  },
+  {
+   "family": "mixed",
+   "edits": 2,
+   "engine": {
+    "rate": 0.9246800731261426,
+    "ci": [
+     0.8885467980295566,
+     0.9774977497749775
+    ],
+    "frames": 2735
+   },
+   "b0": {
+    "rate": 0.3513711151736746,
+    "ci": [
+     0.16133004926108374,
+     0.6291629162916291
+    ],
+    "frames": 2735
+   },
+   "engineSegments": {
+    "k": 49,
+    "n": 62,
+    "rate": 0.7903225806451613,
+    "ci": [
+     0.6736054886034556,
+     0.8731612971368666
+    ]
+   },
+   "b0Segments": {
+    "k": 8,
+    "n": 62,
+    "rate": 0.12903225806451613,
+    "ci": [
+     0.06685798258498754,
+     0.23449556896904517
+    ]
+   },
+   "engineInPoint": {
+    "median": 0,
+    "p95": 2,
+    "exact": 38,
+    "within1": 44,
+    "n": 49
+   }
+  }
+ ],
+ "perEdit": [
+  {
+   "id": "D001",
+   "family": "reencode",
+   "output": "up",
+   "bitrate": "mid",
+   "frames": 711,
+   "engine": 0.9971870604781997,
+   "b0": 0.5949367088607594,
+   "segments": 15,
+   "seconds": 23.093961084000004
+  },
+  {
+   "id": "D002",
+   "family": "grade",
+   "output": "down",
+   "bitrate": "high",
+   "frames": 1701,
+   "engine": 0.993533215755438,
+   "b0": 0.42915931804820695,
+   "segments": 29,
+   "seconds": 89.766704625
+  },
+  {
+   "id": "D003",
+   "family": "captions",
+   "output": "up",
+   "bitrate": "low",
+   "frames": 1273,
+   "engine": 1,
+   "b0": 0.48153967007069914,
+   "segments": 30,
+   "seconds": 45.015813125
+  },
+  {
+   "id": "D004",
+   "family": "crop",
+   "output": "same",
+   "bitrate": "high",
+   "frames": 1707,
+   "engine": 0.987111892208553,
+   "b0": 0.10661980082015231,
+   "segments": 38,
+   "seconds": 97.155557667
+  },
+  {
+   "id": "D005",
+   "family": "reframe",
+   "output": "wide",
+   "bitrate": "low",
+   "frames": 1704,
+   "engine": 0.9776995305164319,
+   "b0": 0.06396713615023474,
+   "segments": 42,
+   "seconds": 93.489921
+  },
+  {
+   "id": "D006",
+   "family": "retime",
+   "output": "same",
+   "bitrate": "high",
+   "frames": 435,
+   "engine": 0.9908045977011494,
+   "b0": 0.2045977011494253,
+   "segments": 8,
+   "seconds": 12.664474833
+  },
+  {
+   "id": "D007",
+   "family": "dissolve",
+   "output": "same",
+   "bitrate": "mid",
+   "frames": 1626,
+   "engine": 0.9907749077490775,
+   "b0": 0.5836408364083641,
+   "segments": 38,
+   "seconds": 82.374761708
+  },
+  {
+   "id": "D008",
+   "family": "slugs",
+   "output": "down",
+   "bitrate": "low",
+   "frames": 460,
+   "engine": 1,
+   "b0": 0.46956521739130436,
+   "segments": 8,
+   "seconds": 13.910784625
+  },
+  {
+   "id": "D009",
+   "family": "mixed",
+   "output": "down",
+   "bitrate": "low",
+   "frames": 1670,
+   "engine": 0.8916167664670659,
+   "b0": 0.1568862275449102,
+   "segments": 52,
+   "seconds": 69.209840625
+  },
+  {
+   "id": "D010",
+   "family": "reencode",
+   "output": "same",
+   "bitrate": "mid",
+   "frames": 730,
+   "engine": 1,
+   "b0": 0.5876712328767123,
+   "segments": 7,
+   "seconds": 35.72882262499999
+  },
+  {
+   "id": "D011",
+   "family": "grade",
+   "output": "down",
+   "bitrate": "high",
+   "frames": 1704,
+   "engine": 0.9653755868544601,
+   "b0": 0.357981220657277,
+   "segments": 44,
+   "seconds": 63.28698291599999
+  },
+  {
+   "id": "D012",
+   "family": "captions",
+   "output": "same",
+   "bitrate": "mid",
+   "frames": 614,
+   "engine": 0.9657980456026058,
+   "b0": 0.15960912052117263,
+   "segments": 9,
+   "seconds": 17.417331792
+  },
+  {
+   "id": "D013",
+   "family": "crop",
+   "output": "same",
+   "bitrate": "low",
+   "frames": 1096,
+   "engine": 0.9251824817518248,
+   "b0": 0,
+   "segments": 11,
+   "seconds": 33.744032917000006
+  },
+  {
+   "id": "D014",
+   "family": "reframe",
+   "output": "vertical",
+   "bitrate": "high",
+   "frames": 999,
+   "engine": 0.978978978978979,
+   "b0": 0,
+   "segments": 17,
+   "seconds": 52.252872499999995
+  },
+  {
+   "id": "D015",
+   "family": "retime",
+   "output": "same",
+   "bitrate": "low",
+   "frames": 973,
+   "engine": 1,
+   "b0": 0.1264131551901336,
+   "segments": 14,
+   "seconds": 25.407166790999998
+  },
+  {
+   "id": "D016",
+   "family": "dissolve",
+   "output": "same",
+   "bitrate": "high",
+   "frames": 572,
+   "engine": 0.9825174825174825,
+   "b0": 0.6765734265734266,
+   "segments": 7,
+   "seconds": 18.031800833000002
+  },
+  {
+   "id": "D017",
+   "family": "slugs",
+   "output": "down",
+   "bitrate": "high",
+   "frames": 1608,
+   "engine": 0.9968905472636815,
+   "b0": 0.46455223880597013,
+   "segments": 21,
+   "seconds": 31.822945542000003
+  },
+  {
+   "id": "D018",
+   "family": "mixed",
+   "output": "up",
+   "bitrate": "mid",
+   "frames": 1155,
+   "engine": 0.9783549783549783,
+   "b0": 0.6051948051948052,
+   "segments": 16,
+   "seconds": 27.936521291000002
+  }
+ ],
+ "misses": [
+  {
+   "edit": "D002",
+   "family": "grade",
+   "renderIn": 1649,
+   "renderOut": 1660,
+   "tags": [
+    "reencode",
+    "down",
+    "grade",
+    "short"
+   ],
+   "clipId": "A006",
+   "reason": "not found",
+   "predicted": "unmatched"
+  },
+  {
+   "edit": "D004",
+   "family": "crop",
+   "renderIn": 1212,
+   "renderOut": 1219,
+   "tags": [
+    "reencode",
+    "same",
+    "crop",
+    "short"
+   ],
+   "clipId": "A010",
+   "reason": "not found",
+   "predicted": "unmatched"
+  },
+  {
+   "edit": "D004",
+   "family": "crop",
+   "renderIn": 1383,
+   "renderOut": 1391,
+   "tags": [
+    "reencode",
+    "same",
+    "crop",
+    "short"
+   ],
+   "clipId": "A018",
+   "reason": "not found",
+   "predicted": "A018 @217"
+  },
+  {
+   "edit": "D004",
+   "family": "crop",
+   "renderIn": 1701,
+   "renderOut": 1707,
+   "tags": [
+    "reencode",
+    "same",
+    "crop",
+    "short"
+   ],
+   "clipId": "A021",
+   "reason": "not found",
+   "predicted": "A021 @243"
+  },
+  {
+   "edit": "D005",
+   "family": "reframe",
+   "renderIn": 368,
+   "renderOut": 378,
+   "tags": [
+    "reencode",
+    "wide",
+    "reframe",
+    "short"
+   ],
+   "clipId": "A009",
+   "reason": "not found",
+   "predicted": "A009 @149"
+  },
+  {
+   "edit": "D005",
+   "family": "reframe",
+   "renderIn": 411,
+   "renderOut": 428,
+   "tags": [
+    "reencode",
+    "wide",
+    "reframe",
+    "short"
+   ],
+   "clipId": "A003",
+   "reason": "not found",
+   "predicted": "A003 @157"
+  },
+  {
+   "edit": "D005",
+   "family": "reframe",
+   "renderIn": 948,
+   "renderOut": 954,
+   "tags": [
+    "reencode",
+    "wide",
+    "reframe",
+    "short"
+   ],
+   "clipId": "A017",
+   "reason": "not found",
+   "predicted": "A017 @314"
+  },
+  {
+   "edit": "D007",
+   "family": "dissolve",
+   "renderIn": 302,
+   "renderOut": 308,
+   "tags": [
+    "reencode",
+    "same",
+    "short"
+   ],
+   "clipId": "A004",
+   "reason": "not found",
+   "predicted": "A004 @318"
+  },
+  {
+   "edit": "D007",
+   "family": "dissolve",
+   "renderIn": 1617,
+   "renderOut": 1626,
+   "tags": [
+    "reencode",
+    "same",
+    "short"
+   ],
+   "clipId": "A010",
+   "reason": "not found",
+   "predicted": "A009 @37"
+  },
+  {
+   "edit": "D009",
+   "family": "mixed",
+   "renderIn": 0,
+   "renderOut": 6,
+   "tags": [
+    "reencode",
+    "down",
+    "retime",
+    "crop",
+    "grade",
+    "caption",
+    "short"
+   ],
+   "clipId": "A029",
+   "reason": "not found",
+   "predicted": "A030 @59"
+  },
+  {
+   "edit": "D009",
+   "family": "mixed",
+   "renderIn": 195,
+   "renderOut": 201,
+   "tags": [
+    "reencode",
+    "down",
+    "crop",
+    "grade",
+    "caption",
+    "short"
+   ],
+   "clipId": "A022",
+   "reason": "not found",
+   "predicted": "A022 @185"
+  },
+  {
+   "edit": "D009",
+   "family": "mixed",
+   "renderIn": 950,
+   "renderOut": 957,
+   "tags": [
+    "reencode",
+    "down",
+    "crop",
+    "grade",
+    "short"
+   ],
+   "clipId": "A015",
+   "reason": "not found",
+   "predicted": "A014 @261"
+  },
+  {
+   "edit": "D009",
+   "family": "mixed",
+   "renderIn": 957,
+   "renderOut": 986,
+   "tags": [
+    "reencode",
+    "down",
+    "retime",
+    "crop"
+   ],
+   "clipId": "A025",
+   "reason": "partly wrong",
+   "predicted": "A025 @152"
+  },
+  {
+   "edit": "D009",
+   "family": "mixed",
+   "renderIn": 1196,
+   "renderOut": 1240,
+   "tags": [
+    "reencode",
+    "down",
+    "dissolve"
+   ],
+   "clipId": "A008",
+   "reason": "not found",
+   "predicted": "A008 @269"
+  },
+  {
+   "edit": "D009",
+   "family": "mixed",
+   "renderIn": 1300,
+   "renderOut": 1309,
+   "tags": [
+    "reencode",
+    "down",
+    "retime",
+    "short"
+   ],
+   "clipId": "A021",
+   "reason": "not found",
+   "predicted": "unmatched"
+  },
+  {
+   "edit": "D009",
+   "family": "mixed",
+   "renderIn": 1309,
+   "renderOut": 1315,
+   "tags": [
+    "reencode",
+    "down",
+    "crop",
+    "short"
+   ],
+   "clipId": "A016",
+   "reason": "not found",
+   "predicted": "unmatched"
+  },
+  {
+   "edit": "D009",
+   "family": "mixed",
+   "renderIn": 1315,
+   "renderOut": 1322,
+   "tags": [
+    "reencode",
+    "down",
+    "retime",
+    "grade",
+    "short"
+   ],
+   "clipId": "A026",
+   "reason": "not found",
+   "predicted": "unmatched"
+  },
+  {
+   "edit": "D009",
+   "family": "mixed",
+   "renderIn": 1322,
+   "renderOut": 1334,
+   "tags": [
+    "reencode",
+    "down",
+    "crop",
+    "grade",
+    "short",
+    "dissolve"
+   ],
+   "clipId": "A008",
+   "reason": "not found",
+   "predicted": "unmatched"
+  },
+  {
+   "edit": "D009",
+   "family": "mixed",
+   "renderIn": 1433,
+   "renderOut": 1463,
+   "tags": [
+    "reencode",
+    "down",
+    "retime",
+    "crop",
+    "caption"
+   ],
+   "clipId": "A012",
+   "reason": "not found",
+   "predicted": "unmatched"
+  },
+  {
+   "edit": "D009",
+   "family": "mixed",
+   "renderIn": 1569,
+   "renderOut": 1584,
+   "tags": [
+    "reencode",
+    "down",
+    "crop",
+    "short"
+   ],
+   "clipId": "A032",
+   "reason": "not found",
+   "predicted": "A032 @274"
+  },
+  {
+   "edit": "D009",
+   "family": "mixed",
+   "renderIn": 1664,
+   "renderOut": 1670,
+   "tags": [
+    "reencode",
+    "down",
+    "crop",
+    "short"
+   ],
+   "clipId": "A015",
+   "reason": "not found",
+   "predicted": "A016 @12"
+  },
+  {
+   "edit": "D011",
+   "family": "grade",
+   "renderIn": 1399,
+   "renderOut": 1406,
+   "tags": [
+    "reencode",
+    "down",
+    "short"
+   ],
+   "clipId": "A027",
+   "reason": "not found",
+   "predicted": "unmatched"
+  },
+  {
+   "edit": "D011",
+   "family": "grade",
+   "renderIn": 1617,
+   "renderOut": 1623,
+   "tags": [
+    "reencode",
+    "down",
+    "grade",
+    "short"
+   ],
+   "clipId": "A011",
+   "reason": "not found",
+   "predicted": "A010 @81"
+  },
+  {
+   "edit": "D012",
+   "family": "captions",
+   "renderIn": 607,
+   "renderOut": 614,
+   "tags": [
+    "reencode",
+    "same",
+    "caption",
+    "short"
+   ],
+   "clipId": "A011",
+   "reason": "not found",
+   "predicted": "A007 @369"
+  },
+  {
+   "edit": "D013",
+   "family": "crop",
+   "renderIn": 577,
+   "renderOut": 711,
+   "tags": [
+    "reencode",
+    "same",
+    "crop"
+   ],
+   "clipId": "A031",
+   "reason": "partly wrong",
+   "predicted": "A031 @94"
+  },
+  {
+   "edit": "D014",
+   "family": "reframe",
+   "renderIn": 549,
+   "renderOut": 564,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "short"
+   ],
+   "clipId": "A027",
+   "reason": "not found",
+   "predicted": "A027 @143"
+  },
+  {
+   "edit": "D014",
+   "family": "reframe",
+   "renderIn": 607,
+   "renderOut": 613,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "crop",
+    "short"
+   ],
+   "clipId": "A027",
+   "reason": "not found",
+   "predicted": "A027 @88"
+  },
+  {
+   "edit": "D016",
+   "family": "dissolve",
+   "renderIn": 0,
+   "renderOut": 14,
+   "tags": [
+    "reencode",
+    "same",
+    "short",
+    "dissolve"
+   ],
+   "clipId": "A028",
+   "reason": "not found",
+   "predicted": "A029 @20"
+  },
+  {
+   "edit": "D018",
+   "family": "mixed",
+   "renderIn": 17,
+   "renderOut": 49,
+   "tags": [
+    "reencode",
+    "up",
+    "crop",
+    "grade",
+    "dissolve"
+   ],
+   "clipId": "A022",
+   "reason": "partly wrong",
+   "predicted": "A022 @361"
+  }
+ ]
+}

@@ -1,0 +1,3061 @@
+{
+ "headline": {
+  "edits": 63,
+  "frames": 65869,
+  "engineFrameAccuracy": {
+   "rate": 0.9691253983819563,
+   "ci": [
+    0.9539521997463115,
+    0.9812106421830469
+   ],
+   "frames": 65264
+  },
+  "b0FrameAccuracy": {
+   "rate": 0.31159597940671735,
+   "ci": [
+    0.2514555603263203,
+    0.3750322414237813
+   ],
+   "frames": 65264
+  },
+  "engineSegments": {
+   "k": 1277,
+   "n": 1366,
+   "rate": 0.9348462664714495,
+   "ci": [
+    0.9205004575989135,
+    0.9467530993086881
+   ]
+  },
+  "b0Segments": {
+   "k": 333,
+   "n": 1366,
+   "rate": 0.24377745241581258,
+   "ci": [
+    0.22174716733689695,
+    0.2672448445862334
+   ]
+  },
+  "engineInPoint": {
+   "median": 0,
+   "p95": 1,
+   "exact": 1123,
+   "within1": 1258,
+   "n": 1277
+  },
+  "b0InPoint": {
+   "median": 0,
+   "p95": 1,
+   "exact": 189,
+   "within1": 320,
+   "n": 333
+  },
+  "engineBoundaryF1": 0.9828101644245143,
+  "b0BoundaryF1": 0.626361246714232,
+  "engineSlugs": {
+   "k": 25,
+   "n": 26,
+   "rate": 0.9615384615384616,
+   "ci": [
+    0.811068230080416,
+    0.9931781910230102
+   ]
+  },
+  "b0Slugs": {
+   "k": 7,
+   "n": 26,
+   "rate": 0.2692307692307692,
+   "ci": [
+    0.13704275525067386,
+    0.46083403419761304
+   ]
+  },
+  "engineSecPerMin": 40.98980301748257
+ },
+ "engine": {
+  "edits": 63,
+  "frameAccuracyMatched": {
+   "rate": 0.9691253983819563,
+   "ci": [
+    0.9539521997463115,
+    0.9812106421830469
+   ],
+   "frames": 65264
+  },
+  "frameAccuracyAll": {
+   "rate": 0.9691964353489502,
+   "ci": [
+    0.9542114342375138,
+    0.9812282500397095
+   ],
+   "frames": 65869
+  },
+  "segmentsIdentified": {
+   "k": 1277,
+   "n": 1366,
+   "rate": 0.9348462664714495,
+   "ci": [
+    0.9205004575989135,
+    0.9467530993086881
+   ]
+  },
+  "strictClip": {
+   "k": 1216,
+   "n": 1366,
+   "rate": 0.890190336749634,
+   "ci": [
+    0.8725029253376894,
+    0.9056892393622292
+   ]
+  },
+  "inPointError": {
+   "median": 0,
+   "p95": 1,
+   "exact": 1123,
+   "within1": 1258,
+   "n": 1277
+  },
+  "speedError": {
+   "median": 0.015099999999999891,
+   "p95": 0.2909999999999999,
+   "n": 393
+  },
+  "boundaries": {
+   "precision": 0.9762435040831478,
+   "recall": 0.9894657637321295,
+   "f1": 0.9828101644245143,
+   "truth": 1329,
+   "predicted": 1347,
+   "hits": 1315
+  },
+  "slugsLeftUnlinked": {
+   "k": 25,
+   "n": 26,
+   "rate": 0.9615384615384616,
+   "ci": [
+    0.811068230080416,
+    0.9931781910230102
+   ]
+  },
+  "unmatchedFrames": {
+   "truth": 605,
+   "correct": 591,
+   "falselyLinked": 14
+  },
+  "unmatchedFlagPrecision": {
+   "k": 591,
+   "n": 756,
+   "rate": 0.7817460317460317
+  },
+  "secondsPerRenderMinute": 40.98980301748257,
+  "byTag": {
+   "reencode": {
+    "frames": 65264,
+    "correct": 63249,
+    "rate": 0.9691253983819563,
+    "ci": [
+     0.9539521997463115,
+     0.9812106421830469
+    ]
+   },
+   "same": {
+    "frames": 34857,
+    "correct": 34396,
+    "rate": 0.986774535961213,
+    "ci": [
+     0.9793501720818993,
+     0.9934316480879148
+    ]
+   },
+   "short": {
+    "frames": 7204,
+    "correct": 6420,
+    "rate": 0.8911715713492504,
+    "ci": [
+     0.8435173697270472,
+     0.9305574393055744
+    ]
+   },
+   "grade": {
+    "frames": 15728,
+    "correct": 15229,
+    "rate": 0.9682731434384537,
+    "ci": [
+     0.9355942199941021,
+     0.9888451443569554
+    ]
+   },
+   "caption": {
+    "frames": 10156,
+    "correct": 9886,
+    "rate": 0.9734147302087436,
+    "ci": [
+     0.932906894100924,
+     0.9952162265595101
+    ]
+   },
+   "crop": {
+    "frames": 9695,
+    "correct": 8686,
+    "rate": 0.8959257349149046,
+    "ci": [
+     0.8236655576450166,
+     0.9442577030812325
+    ]
+   },
+   "vertical": {
+    "frames": 7410,
+    "correct": 6488,
+    "rate": 0.8755735492577598,
+    "ci": [
+     0.8323684872892021,
+     0.9330074235017201
+    ]
+   },
+   "reframe": {
+    "frames": 8787,
+    "correct": 7757,
+    "rate": 0.8827813815864345,
+    "ci": [
+     0.845407872219053,
+     0.9349521051459122
+    ]
+   },
+   "retime": {
+    "frames": 7988,
+    "correct": 7629,
+    "rate": 0.9550575863795694,
+    "ci": [
+     0.8886328725038403,
+     0.9916016796640672
+    ]
+   },
+   "dissolve": {
+    "frames": 5921,
+    "correct": 5714,
+    "rate": 0.9650396892416822,
+    "ci": [
+     0.8924418604651163,
+     0.9983133038161501
+    ]
+   },
+   "down": {
+    "frames": 15045,
+    "correct": 14628,
+    "rate": 0.9722831505483549,
+    "ci": [
+     0.9514474722340232,
+     0.9903981091661127
+    ]
+   },
+   "slug": {
+    "frames": 605,
+    "correct": 591,
+    "rate": 0.9768595041322314,
+    "ci": [
+     0.9056179775280899,
+     1
+    ]
+   },
+   "generated": {
+    "frames": 180,
+    "correct": 180,
+    "rate": 1,
+    "ci": [
+     1,
+     1
+    ]
+   },
+   "unknown_stock": {
+    "frames": 185,
+    "correct": 171,
+    "rate": 0.9243243243243243,
+    "ci": [
+     0.7181208053691275,
+     1
+    ]
+   },
+   "up": {
+    "frames": 6575,
+    "correct": 6468,
+    "rate": 0.9837262357414449,
+    "ci": [
+     0.9476082004555809,
+     0.9974427822529088
+    ]
+   },
+   "black": {
+    "frames": 34,
+    "correct": 34,
+    "rate": 1,
+    "ci": [
+     1,
+     1
+    ]
+   },
+   "wide": {
+    "frames": 1377,
+    "correct": 1269,
+    "rate": 0.9215686274509803,
+    "ci": [
+     0.8990929705215419,
+     0.9937106918238994
+    ]
+   },
+   "title": {
+    "frames": 103,
+    "correct": 103,
+    "rate": 1,
+    "ci": [
+     1,
+     1
+    ]
+   },
+   "color": {
+    "frames": 103,
+    "correct": 103,
+    "rate": 1,
+    "ci": [
+     1,
+     1
+    ]
+   }
+  }
+ },
+ "b0": {
+  "edits": 63,
+  "frameAccuracyMatched": {
+   "rate": 0.31159597940671735,
+   "ci": [
+    0.2514555603263203,
+    0.3750322414237813
+   ],
+   "frames": 65264
+  },
+  "frameAccuracyAll": {
+   "rate": 0.3121195099363889,
+   "ci": [
+    0.2521654782771472,
+    0.3749744106577642
+   ],
+   "frames": 65869
+  },
+  "segmentsIdentified": {
+   "k": 333,
+   "n": 1366,
+   "rate": 0.24377745241581258,
+   "ci": [
+    0.22174716733689695,
+    0.2672448445862334
+   ]
+  },
+  "strictClip": {
+   "k": 295,
+   "n": 1366,
+   "rate": 0.21595900439238652,
+   "ci": [
+    0.19495007916200366,
+    0.23856106548420944
+   ]
+  },
+  "inPointError": {
+   "median": 0,
+   "p95": 1,
+   "exact": 189,
+   "within1": 320,
+   "n": 333
+  },
+  "speedError": {
+   "median": 0.16599999999999993,
+   "p95": 0.42900000000000005,
+   "n": 22
+  },
+  "boundaries": {
+   "precision": 0.6251874062968515,
+   "recall": 0.6275395033860045,
+   "f1": 0.626361246714232,
+   "truth": 1329,
+   "predicted": 1334,
+   "hits": 834
+  },
+  "slugsLeftUnlinked": {
+   "k": 7,
+   "n": 26,
+   "rate": 0.2692307692307692,
+   "ci": [
+    0.13704275525067386,
+    0.46083403419761304
+   ]
+  },
+  "unmatchedFrames": {
+   "truth": 605,
+   "correct": 223,
+   "falselyLinked": 382
+  },
+  "unmatchedFlagPrecision": {
+   "k": 223,
+   "n": 8330,
+   "rate": 0.026770708283313325
+  },
+  "secondsPerRenderMinute": 9.341296416292945,
+  "byTag": {
+   "reencode": {
+    "frames": 65264,
+    "correct": 20336,
+    "rate": 0.31159597940671735,
+    "ci": [
+     0.2514555603263203,
+     0.3750322414237813
+    ]
+   },
+   "same": {
+    "frames": 34857,
+    "correct": 13279,
+    "rate": 0.38095647932983334,
+    "ci": [
+     0.3129778605145934,
+     0.44691336676465504
+    ]
+   },
+   "short": {
+    "frames": 7204,
+    "correct": 1613,
+    "rate": 0.2239033870072182,
+    "ci": [
+     0.1720937549158408,
+     0.26738578680203046
+    ]
+   },
+   "grade": {
+    "frames": 15728,
+    "correct": 5285,
+    "rate": 0.3360249237029502,
+    "ci": [
+     0.2577565632458234,
+     0.40246394230769234
+    ]
+   },
+   "caption": {
+    "frames": 10156,
+    "correct": 2271,
+    "rate": 0.22361165813312328,
+    "ci": [
+     0.14263785570905657,
+     0.2865879375790806
+    ]
+   },
+   "crop": {
+    "frames": 9695,
+    "correct": 76,
+    "rate": 0.007839092315626612,
+    "ci": [
+     0.00030446034404018875,
+     0.017111925964728478
+    ]
+   },
+   "vertical": {
+    "frames": 7410,
+    "correct": 0,
+    "rate": 0,
+    "ci": [
+     0,
+     0
+    ]
+   },
+   "reframe": {
+    "frames": 8787,
+    "correct": 0,
+    "rate": 0,
+    "ci": [
+     0,
+     0
+    ]
+   },
+   "retime": {
+    "frames": 7988,
+    "correct": 1203,
+    "rate": 0.15060090135202805,
+    "ci": [
+     0.09848313334842654,
+     0.18880208333333334
+    ]
+   },
+   "dissolve": {
+    "frames": 5921,
+    "correct": 2187,
+    "rate": 0.36936328322918427,
+    "ci": [
+     0.20672268907563024,
+     0.4726643598615917
+    ]
+   },
+   "down": {
+    "frames": 15045,
+    "correct": 5154,
+    "rate": 0.34257228315054833,
+    "ci": [
+     0.22029525584061918,
+     0.4682444766161012
+    ]
+   },
+   "slug": {
+    "frames": 605,
+    "correct": 223,
+    "rate": 0.3685950413223141,
+    "ci": [
+     0.18771331058020477,
+     0.5509090909090909
+    ]
+   },
+   "generated": {
+    "frames": 180,
+    "correct": 142,
+    "rate": 0.7888888888888889,
+    "ci": [
+     0.2631578947368421,
+     1
+    ]
+   },
+   "unknown_stock": {
+    "frames": 185,
+    "correct": 59,
+    "rate": 0.31891891891891894,
+    "ci": [
+     0.07264957264957266,
+     0.6115107913669064
+    ]
+   },
+   "up": {
+    "frames": 6575,
+    "correct": 1903,
+    "rate": 0.28942965779467683,
+    "ci": [
+     0.21886021904585112,
+     0.34516327788046824
+    ]
+   },
+   "black": {
+    "frames": 34,
+    "correct": 0,
+    "rate": 0,
+    "ci": [
+     0,
+     0
+    ]
+   },
+   "wide": {
+    "frames": 1377,
+    "correct": 0,
+    "rate": 0,
+    "ci": [
+     0,
+     0
+    ]
+   },
+   "title": {
+    "frames": 103,
+    "correct": 22,
+    "rate": 0.21359223300970873,
+    "ci": [
+     0,
+     0.8354430379746836
+    ]
+   },
+   "color": {
+    "frames": 103,
+    "correct": 0,
+    "rate": 0,
+    "ci": [
+     0,
+     0
+    ]
+   }
+  }
+ },
+ "byFamily": [
+  {
+   "family": "reencode",
+   "edits": 7,
+   "engine": {
+    "rate": 0.9973489605134644,
+    "ci": [
+     0.9928955866523144,
+     0.999428462564298
+    ],
+    "frames": 7167
+   },
+   "b0": {
+    "rate": 0.6051346449002372,
+    "ci": [
+     0.44623023650855875,
+     0.7388901680865761
+    ],
+    "frames": 7167
+   },
+   "engineSegments": {
+    "k": 148,
+    "n": 151,
+    "rate": 0.9801324503311258,
+    "ci": [
+     0.9432201325738395,
+     0.9932207205302358
+    ]
+   },
+   "b0Segments": {
+    "k": 68,
+    "n": 151,
+    "rate": 0.4503311258278146,
+    "ci": [
+     0.3731875138079083,
+     0.52993929449167
+    ]
+   },
+   "engineInPoint": {
+    "median": 0,
+    "p95": 0,
+    "exact": 141,
+    "within1": 148,
+    "n": 148
+   }
+  },
+  {
+   "family": "grade",
+   "edits": 7,
+   "engine": {
+    "rate": 0.9763278297195146,
+    "ci": [
+     0.9472213908011573,
+     0.9949273691491815
+    ],
+    "frames": 10054
+   },
+   "b0": {
+    "rate": 0.4189377362243883,
+    "ci": [
+     0.38300923021776145,
+     0.45894015420389184
+    ],
+    "frames": 10054
+   },
+   "engineSegments": {
+    "k": 204,
+    "n": 207,
+    "rate": 0.9855072463768116,
+    "ci": [
+     0.9582630844457733,
+     0.9950592200709825
+    ]
+   },
+   "b0Segments": {
+    "k": 70,
+    "n": 207,
+    "rate": 0.33816425120772947,
+    "ci": [
+     0.2771866762472686,
+     0.4050392222471461
+    ]
+   },
+   "engineInPoint": {
+    "median": 0,
+    "p95": 1,
+    "exact": 186,
+    "within1": 203,
+    "n": 204
+   }
+  },
+  {
+   "family": "captions",
+   "edits": 7,
+   "engine": {
+    "rate": 0.9878085340261816,
+    "ci": [
+     0.9742960855489061,
+     0.9977202781260687
+    ],
+    "frames": 10007
+   },
+   "b0": {
+    "rate": 0.28040371739782155,
+    "ci": [
+     0.24611838913148956,
+     0.32073280866984905
+    ],
+    "frames": 10007
+   },
+   "engineSegments": {
+    "k": 207,
+    "n": 214,
+    "rate": 0.9672897196261683,
+    "ci": [
+     0.9340315746253155,
+     0.9840667133049973
+    ]
+   },
+   "b0Segments": {
+    "k": 50,
+    "n": 214,
+    "rate": 0.2336448598130841,
+    "ci": [
+     0.18195345390503087,
+     0.2947305219746909
+    ]
+   },
+   "engineInPoint": {
+    "median": 0,
+    "p95": 1,
+    "exact": 182,
+    "within1": 205,
+    "n": 207
+   }
+  },
+  {
+   "family": "crop",
+   "edits": 7,
+   "engine": {
+    "rate": 0.9612972107300147,
+    "ci": [
+     0.9358648717297434,
+     0.9827700463883366
+    ],
+    "frames": 7493
+   },
+   "b0": {
+    "rate": 0.15774723074869879,
+    "ci": [
+     0.058302298702966486,
+     0.3013796810607418
+    ],
+    "frames": 7493
+   },
+   "engineSegments": {
+    "k": 105,
+    "n": 120,
+    "rate": 0.875,
+    "ci": [
+     0.8039690855177497,
+     0.9227657111903032
+    ]
+   },
+   "b0Segments": {
+    "k": 11,
+    "n": 120,
+    "rate": 0.09166666666666666,
+    "ci": [
+     0.0519566467894248,
+     0.15670990790625097
+    ]
+   },
+   "engineInPoint": {
+    "median": 0,
+    "p95": 1,
+    "exact": 96,
+    "within1": 104,
+    "n": 105
+   }
+  },
+  {
+   "family": "reframe",
+   "edits": 7,
+   "engine": {
+    "rate": 0.8950513252642868,
+    "ci": [
+     0.8460422960725076,
+     0.9489963129864809
+    ],
+    "frames": 6527
+   },
+   "b0": {
+    "rate": 0,
+    "ci": [
+     0,
+     0
+    ],
+    "frames": 6527
+   },
+   "engineSegments": {
+    "k": 116,
+    "n": 143,
+    "rate": 0.8111888111888111,
+    "ci": [
+     0.739225873872594,
+     0.8668694015806834
+    ]
+   },
+   "b0Segments": {
+    "k": 0,
+    "n": 143,
+    "rate": 0,
+    "ci": [
+     0,
+     0.02616152370990237
+    ]
+   },
+   "engineInPoint": {
+    "median": 0,
+    "p95": 1,
+    "exact": 97,
+    "within1": 112,
+    "n": 116
+   }
+  },
+  {
+   "family": "retime",
+   "edits": 7,
+   "engine": {
+    "rate": 0.9796508266851659,
+    "ci": [
+     0.9635303913405495,
+     0.9951130116065975
+    ],
+    "frames": 8649
+   },
+   "b0": {
+    "rate": 0.2430338767487571,
+    "ci": [
+     0.16866233321929525,
+     0.2981944600201862
+    ],
+    "frames": 8649
+   },
+   "engineSegments": {
+    "k": 214,
+    "n": 224,
+    "rate": 0.9553571428571429,
+    "ci": [
+     0.9197857198917893,
+     0.975573161014946
+    ]
+   },
+   "b0Segments": {
+    "k": 43,
+    "n": 224,
+    "rate": 0.19196428571428573,
+    "ci": [
+     0.1457544583007055,
+     0.24856159285062074
+    ]
+   },
+   "engineInPoint": {
+    "median": 0,
+    "p95": 1,
+    "exact": 177,
+    "within1": 207,
+    "n": 214
+   }
+  },
+  {
+   "family": "dissolve",
+   "edits": 7,
+   "engine": {
+    "rate": 0.9956105972722997,
+    "ci": [
+     0.9892190739460953,
+     0.9997081144191476
+    ],
+    "frames": 6379
+   },
+   "b0": {
+    "rate": 0.517479228719235,
+    "ci": [
+     0.396613648024628,
+     0.584287317620651
+    ],
+    "frames": 6379
+   },
+   "engineSegments": {
+    "k": 148,
+    "n": 151,
+    "rate": 0.9801324503311258,
+    "ci": [
+     0.9432201325738395,
+     0.9932207205302358
+    ]
+   },
+   "b0Segments": {
+    "k": 54,
+    "n": 151,
+    "rate": 0.3576158940397351,
+    "ci": [
+     0.28557084895621565,
+     0.4367260015025757
+    ]
+   },
+   "engineInPoint": {
+    "median": 0,
+    "p95": 1,
+    "exact": 130,
+    "within1": 148,
+    "n": 148
+   }
+  },
+  {
+   "family": "slugs",
+   "edits": 7,
+   "engine": {
+    "rate": 0.9938592347661785,
+    "ci": [
+     0.9775201966982789,
+     1
+    ],
+    "frames": 4234
+   },
+   "b0": {
+    "rate": 0.454416627302787,
+    "ci": [
+     0.32554455445544556,
+     0.5444847020933977
+    ],
+    "frames": 4234
+   },
+   "engineSegments": {
+    "k": 70,
+    "n": 72,
+    "rate": 0.9722222222222222,
+    "ci": [
+     0.9042564183109327,
+     0.9923491385338594
+    ]
+   },
+   "b0Segments": {
+    "k": 30,
+    "n": 72,
+    "rate": 0.4166666666666667,
+    "ci": [
+     0.30985038222496447,
+     0.5319251077436017
+    ]
+   },
+   "engineInPoint": {
+    "median": 0,
+    "p95": 1,
+    "exact": 65,
+    "within1": 70,
+    "n": 70
+   }
+  },
+  {
+   "family": "mixed",
+   "edits": 7,
+   "engine": {
+    "rate": 0.9093395035759361,
+    "ci": [
+     0.8481062085122999,
+     0.9812108559498957
+    ],
+    "frames": 4754
+   },
+   "b0": {
+    "rate": 0.09928481278923013,
+    "ci": [
+     0.024134871339840283,
+     0.22620423892100192
+    ],
+    "frames": 4754
+   },
+   "engineSegments": {
+    "k": 65,
+    "n": 84,
+    "rate": 0.7738095238095238,
+    "ci": [
+     0.6735289274916636,
+     0.8501409510169247
+    ]
+   },
+   "b0Segments": {
+    "k": 7,
+    "n": 84,
+    "rate": 0.08333333333333333,
+    "ci": [
+     0.04095202982832851,
+     0.16215902461512421
+    ]
+   },
+   "engineInPoint": {
+    "median": 0,
+    "p95": 2,
+    "exact": 49,
+    "within1": 61,
+    "n": 65
+   }
+  }
+ ],
+ "perEdit": [
+  {
+   "id": "E001",
+   "family": "reencode",
+   "output": "same",
+   "bitrate": "low",
+   "frames": 363,
+   "engine": 1,
+   "b0": 0.15151515151515152,
+   "segments": 4,
+   "seconds": 7.688459084000001
+  },
+  {
+   "id": "E002",
+   "family": "grade",
+   "output": "same",
+   "bitrate": "mid",
+   "frames": 602,
+   "engine": 0.9900332225913622,
+   "b0": 0.46179401993355484,
+   "segments": 11,
+   "seconds": 11.441073125
+  },
+  {
+   "id": "E003",
+   "family": "captions",
+   "output": "same",
+   "bitrate": "low",
+   "frames": 1719,
+   "engine": 0.9569517161140197,
+   "b0": 0.2629435718440954,
+   "segments": 48,
+   "seconds": 27.94556775
+  },
+  {
+   "id": "E004",
+   "family": "crop",
+   "output": "same",
+   "bitrate": "low",
+   "frames": 649,
+   "engine": 1,
+   "b0": 0.0847457627118644,
+   "segments": 12,
+   "seconds": 13.427729041
+  },
+  {
+   "id": "E005",
+   "family": "reframe",
+   "output": "vertical",
+   "bitrate": "high",
+   "frames": 988,
+   "engine": 0.8562753036437247,
+   "b0": 0,
+   "segments": 16,
+   "seconds": 48.309317208
+  },
+  {
+   "id": "E006",
+   "family": "retime",
+   "output": "same",
+   "bitrate": "low",
+   "frames": 1727,
+   "engine": 0.9924724956572091,
+   "b0": 0.29762594093804284,
+   "segments": 50,
+   "seconds": 27.056329666999996
+  },
+  {
+   "id": "E007",
+   "family": "dissolve",
+   "output": "same",
+   "bitrate": "low",
+   "frames": 49,
+   "engine": 1,
+   "b0": 0.16326530612244897,
+   "segments": 4,
+   "seconds": 2.65527775
+  },
+  {
+   "id": "E008",
+   "family": "slugs",
+   "output": "down",
+   "bitrate": "high",
+   "frames": 889,
+   "engine": 1,
+   "b0": 0.4431946006749156,
+   "segments": 14,
+   "seconds": 15.103639458
+  },
+  {
+   "id": "E009",
+   "family": "mixed",
+   "output": "up",
+   "bitrate": "mid",
+   "frames": 456,
+   "engine": 0.8486842105263158,
+   "b0": 0.08333333333333333,
+   "segments": 10,
+   "seconds": 9.574801083
+  },
+  {
+   "id": "E010",
+   "family": "reencode",
+   "output": "down",
+   "bitrate": "high",
+   "frames": 1708,
+   "engine": 1,
+   "b0": 0.344847775175644,
+   "segments": 44,
+   "seconds": 32.075546917000004
+  },
+  {
+   "id": "E011",
+   "family": "grade",
+   "output": "down",
+   "bitrate": "high",
+   "frames": 1713,
+   "engine": 0.9988324576765908,
+   "b0": 0.3572679509632224,
+   "segments": 46,
+   "seconds": 31.444102541
+  },
+  {
+   "id": "E012",
+   "family": "captions",
+   "output": "same",
+   "bitrate": "mid",
+   "frames": 818,
+   "engine": 0.9877750611246944,
+   "b0": 0.19070904645476772,
+   "segments": 13,
+   "seconds": 14.970133
+  },
+  {
+   "id": "E013",
+   "family": "crop",
+   "output": "same",
+   "bitrate": "low",
+   "frames": 1557,
+   "engine": 0.9877970456005138,
+   "b0": 0.30764290301862557,
+   "segments": 24,
+   "seconds": 30.816154375
+  },
+  {
+   "id": "E014",
+   "family": "reframe",
+   "output": "vertical",
+   "bitrate": "high",
+   "frames": 1711,
+   "engine": 0.9479836353009936,
+   "b0": 0,
+   "segments": 42,
+   "seconds": 111.599590417
+  },
+  {
+   "id": "E015",
+   "family": "retime",
+   "output": "same",
+   "bitrate": "high",
+   "frames": 382,
+   "engine": 0.9973821989528796,
+   "b0": 0.337696335078534,
+   "segments": 10,
+   "seconds": 10.5378765
+  },
+  {
+   "id": "E016",
+   "family": "dissolve",
+   "output": "same",
+   "bitrate": "high",
+   "frames": 566,
+   "engine": 1,
+   "b0": 0.43286219081272087,
+   "segments": 7,
+   "seconds": 17.001214834
+  },
+  {
+   "id": "E017",
+   "family": "slugs",
+   "output": "same",
+   "bitrate": "low",
+   "frames": 73,
+   "engine": 1,
+   "b0": 0.410958904109589,
+   "segments": 3,
+   "seconds": 3.43188125
+  },
+  {
+   "id": "E018",
+   "family": "mixed",
+   "output": "up",
+   "bitrate": "high",
+   "frames": 407,
+   "engine": 1,
+   "b0": 0.40540540540540543,
+   "segments": 9,
+   "seconds": 10.480954667
+  },
+  {
+   "id": "E019",
+   "family": "reencode",
+   "output": "same",
+   "bitrate": "high",
+   "frames": 1607,
+   "engine": 0.9962663347853142,
+   "b0": 0.7031736154324829,
+   "segments": 29,
+   "seconds": 35.952530292
+  },
+  {
+   "id": "E020",
+   "family": "grade",
+   "output": "same",
+   "bitrate": "high",
+   "frames": 1218,
+   "engine": 0.9671592775041051,
+   "b0": 0.4614121510673235,
+   "segments": 16,
+   "seconds": 29.407152875
+  },
+  {
+   "id": "E021",
+   "family": "captions",
+   "output": "up",
+   "bitrate": "high",
+   "frames": 658,
+   "engine": 1,
+   "b0": 0.3617021276595745,
+   "segments": 6,
+   "seconds": 16.703951208
+  },
+  {
+   "id": "E022",
+   "family": "crop",
+   "output": "down",
+   "bitrate": "mid",
+   "frames": 1699,
+   "engine": 0.9323131253678635,
+   "b0": 0,
+   "segments": 22,
+   "seconds": 36.244674542
+  },
+  {
+   "id": "E023",
+   "family": "reframe",
+   "output": "wide",
+   "bitrate": "high",
+   "frames": 354,
+   "engine": 0.903954802259887,
+   "b0": 0,
+   "segments": 6,
+   "seconds": 6.929930875
+  },
+  {
+   "id": "E024",
+   "family": "retime",
+   "output": "same",
+   "bitrate": "low",
+   "frames": 1598,
+   "engine": 0.9943679599499374,
+   "b0": 0.311639549436796,
+   "segments": 37,
+   "seconds": 32.65743
+  },
+  {
+   "id": "E025",
+   "family": "dissolve",
+   "output": "same",
+   "bitrate": "mid",
+   "frames": 345,
+   "engine": 0.9942028985507246,
+   "b0": 0.2927536231884058,
+   "segments": 9,
+   "seconds": 7.466525792
+  },
+  {
+   "id": "E026",
+   "family": "slugs",
+   "output": "same",
+   "bitrate": "mid",
+   "frames": 747,
+   "engine": 1,
+   "b0": 0.5542168674698795,
+   "segments": 22,
+   "seconds": 17.256825958
+  },
+  {
+   "id": "E027",
+   "family": "mixed",
+   "output": "down",
+   "bitrate": "high",
+   "frames": 470,
+   "engine": 1,
+   "b0": 0.28936170212765955,
+   "segments": 4,
+   "seconds": 12.666645999999998
+  },
+  {
+   "id": "E028",
+   "family": "reencode",
+   "output": "same",
+   "bitrate": "low",
+   "frames": 1704,
+   "engine": 1,
+   "b0": 0.6795774647887324,
+   "segments": 50,
+   "seconds": 37.92494275
+  },
+  {
+   "id": "E029",
+   "family": "grade",
+   "output": "same",
+   "bitrate": "mid",
+   "frames": 1710,
+   "engine": 0.9923976608187135,
+   "b0": 0.36198830409356725,
+   "segments": 37,
+   "seconds": 30.328129707999995
+  },
+  {
+   "id": "E030",
+   "family": "captions",
+   "output": "up",
+   "bitrate": "low",
+   "frames": 1713,
+   "engine": 0.989492119089317,
+   "b0": 0.237594862813777,
+   "segments": 56,
+   "seconds": 34.693900625000005
+  },
+  {
+   "id": "E031",
+   "family": "crop",
+   "output": "down",
+   "bitrate": "high",
+   "frames": 834,
+   "engine": 0.9376498800959233,
+   "b0": 0.37170263788968827,
+   "segments": 15,
+   "seconds": 18.866068583
+  },
+  {
+   "id": "E032",
+   "family": "reframe",
+   "output": "wide",
+   "bitrate": "mid",
+   "frames": 318,
+   "engine": 0.9937106918238994,
+   "b0": 0,
+   "segments": 7,
+   "seconds": 7.841130791
+  },
+  {
+   "id": "E033",
+   "family": "retime",
+   "output": "same",
+   "bitrate": "high",
+   "frames": 1701,
+   "engine": 0.9653145208700764,
+   "b0": 0.18165784832451498,
+   "segments": 48,
+   "seconds": 29.973316542
+  },
+  {
+   "id": "E034",
+   "family": "dissolve",
+   "output": "same",
+   "bitrate": "high",
+   "frames": 1613,
+   "engine": 1,
+   "b0": 0.46931184128952264,
+   "segments": 32,
+   "seconds": 27.867561125
+  },
+  {
+   "id": "E035",
+   "family": "slugs",
+   "output": "down",
+   "bitrate": "high",
+   "frames": 407,
+   "engine": 0.9533169533169533,
+   "b0": 0.18427518427518427,
+   "segments": 8,
+   "seconds": 7.807443333
+  },
+  {
+   "id": "E036",
+   "family": "mixed",
+   "output": "vertical",
+   "bitrate": "high",
+   "frames": 706,
+   "engine": 0.9093484419263456,
+   "b0": 0.09631728045325778,
+   "segments": 15,
+   "seconds": 36.454143833
+  },
+  {
+   "id": "E037",
+   "family": "reencode",
+   "output": "down",
+   "bitrate": "mid",
+   "frames": 873,
+   "engine": 1,
+   "b0": 0.8155784650630011,
+   "segments": 10,
+   "seconds": 15.123542833
+  },
+  {
+   "id": "E038",
+   "family": "grade",
+   "output": "same",
+   "bitrate": "mid",
+   "frames": 1724,
+   "engine": 1,
+   "b0": 0.48549883990719256,
+   "segments": 61,
+   "seconds": 29.9642205
+  },
+  {
+   "id": "E039",
+   "family": "captions",
+   "output": "up",
+   "bitrate": "mid",
+   "frames": 1700,
+   "engine": 0.9882352941176471,
+   "b0": 0.3635294117647059,
+   "segments": 27,
+   "seconds": 29.46824775
+  },
+  {
+   "id": "E040",
+   "family": "crop",
+   "output": "same",
+   "bitrate": "mid",
+   "frames": 695,
+   "engine": 0.902158273381295,
+   "b0": 0.16258992805755396,
+   "segments": 8,
+   "seconds": 14.579631125
+  },
+  {
+   "id": "E041",
+   "family": "reframe",
+   "output": "vertical",
+   "bitrate": "mid",
+   "frames": 738,
+   "engine": 0.9661246612466124,
+   "b0": 0,
+   "segments": 12,
+   "seconds": 38.099832125
+  },
+  {
+   "id": "E042",
+   "family": "retime",
+   "output": "same",
+   "bitrate": "mid",
+   "frames": 1356,
+   "engine": 0.9985250737463127,
+   "b0": 0.10766961651917405,
+   "segments": 15,
+   "seconds": 22.293957917
+  },
+  {
+   "id": "E043",
+   "family": "dissolve",
+   "output": "same",
+   "bitrate": "mid",
+   "frames": 1588,
+   "engine": 0.9911838790931989,
+   "b0": 0.6032745591939547,
+   "segments": 58,
+   "seconds": 26.620167458
+  },
+  {
+   "id": "E044",
+   "family": "slugs",
+   "output": "same",
+   "bitrate": "low",
+   "frames": 47,
+   "engine": 1,
+   "b0": 0.5319148936170213,
+   "segments": 4,
+   "seconds": 2.0431964579999997
+  },
+  {
+   "id": "E045",
+   "family": "mixed",
+   "output": "down",
+   "bitrate": "low",
+   "frames": 49,
+   "engine": 0.5306122448979592,
+   "b0": 0,
+   "segments": 3,
+   "seconds": 2.7897489999999996
+  },
+  {
+   "id": "E046",
+   "family": "reencode",
+   "output": "down",
+   "bitrate": "low",
+   "frames": 190,
+   "engine": 0.9631578947368421,
+   "b0": 0.8526315789473684,
+   "segments": 4,
+   "seconds": 4.6570022909999995
+  },
+  {
+   "id": "E047",
+   "family": "grade",
+   "output": "down",
+   "bitrate": "high",
+   "frames": 1388,
+   "engine": 0.9020172910662824,
+   "b0": 0.4495677233429395,
+   "segments": 18,
+   "seconds": 24.779455332999998
+  },
+  {
+   "id": "E048",
+   "family": "captions",
+   "output": "same",
+   "bitrate": "mid",
+   "frames": 1700,
+   "engine": 1,
+   "b0": 0.27294117647058824,
+   "segments": 26,
+   "seconds": 31.0729905
+  },
+  {
+   "id": "E049",
+   "family": "crop",
+   "output": "down",
+   "bitrate": "high",
+   "frames": 1700,
+   "engine": 0.9788235294117648,
+   "b0": 0.03470588235294118,
+   "segments": 33,
+   "seconds": 41.795024042
+  },
+  {
+   "id": "E050",
+   "family": "reframe",
+   "output": "wide",
+   "bitrate": "high",
+   "frames": 705,
+   "engine": 0.8978723404255319,
+   "b0": 0,
+   "segments": 12,
+   "seconds": 13.412250875000002
+  },
+  {
+   "id": "E051",
+   "family": "retime",
+   "output": "same",
+   "bitrate": "mid",
+   "frames": 168,
+   "engine": 0.9761904761904762,
+   "b0": 0.06547619047619048,
+   "segments": 4,
+   "seconds": 4.849809083
+  },
+  {
+   "id": "E052",
+   "family": "dissolve",
+   "output": "same",
+   "bitrate": "high",
+   "frames": 635,
+   "engine": 0.9811023622047244,
+   "b0": 0.3669291338582677,
+   "segments": 14,
+   "seconds": 15.075446916999999
+  },
+  {
+   "id": "E053",
+   "family": "slugs",
+   "output": "same",
+   "bitrate": "mid",
+   "frames": 1134,
+   "engine": 0.9938271604938271,
+   "b0": 0.3509700176366843,
+   "segments": 18,
+   "seconds": 26.217485874999998
+  },
+  {
+   "id": "E054",
+   "family": "mixed",
+   "output": "vertical",
+   "bitrate": "mid",
+   "frames": 1650,
+   "engine": 0.8296969696969697,
+   "b0": 0,
+   "segments": 36,
+   "seconds": 194.60715299999998
+  },
+  {
+   "id": "E055",
+   "family": "reencode",
+   "output": "same",
+   "bitrate": "low",
+   "frames": 722,
+   "engine": 0.9916897506925207,
+   "b0": 0.7354570637119113,
+   "segments": 10,
+   "seconds": 17.563877916000003
+  },
+  {
+   "id": "E056",
+   "family": "grade",
+   "output": "down",
+   "bitrate": "mid",
+   "frames": 1699,
+   "engine": 0.9758681577398469,
+   "b0": 0.4002354326074161,
+   "segments": 18,
+   "seconds": 37.079363916999995
+  },
+  {
+   "id": "E057",
+   "family": "captions",
+   "output": "up",
+   "bitrate": "high",
+   "frames": 1699,
+   "engine": 1,
+   "b0": 0.2772218952324897,
+   "segments": 38,
+   "seconds": 35.211972917
+  },
+  {
+   "id": "E058",
+   "family": "crop",
+   "output": "down",
+   "bitrate": "high",
+   "frames": 359,
+   "engine": 1,
+   "b0": 0.4623955431754875,
+   "segments": 6,
+   "seconds": 13.449551833
+  },
+  {
+   "id": "E059",
+   "family": "reframe",
+   "output": "vertical",
+   "bitrate": "mid",
+   "frames": 1713,
+   "engine": 0.8126094570928196,
+   "b0": 0,
+   "segments": 48,
+   "seconds": 191.865086209
+  },
+  {
+   "id": "E060",
+   "family": "retime",
+   "output": "same",
+   "bitrate": "high",
+   "frames": 1717,
+   "engine": 0.9487478159580663,
+   "b0": 0.28829353523587653,
+   "segments": 60,
+   "seconds": 70.522753584
+  },
+  {
+   "id": "E061",
+   "family": "dissolve",
+   "output": "same",
+   "bitrate": "high",
+   "frames": 1583,
+   "engine": 1,
+   "b0": 0.6310802274162982,
+   "segments": 27,
+   "seconds": 47.096018916999995
+  },
+  {
+   "id": "E062",
+   "family": "slugs",
+   "output": "down",
+   "bitrate": "mid",
+   "frames": 1344,
+   "engine": 1,
+   "b0": 0.5275297619047619,
+   "segments": 21,
+   "seconds": 46.274798917
+  },
+  {
+   "id": "E063",
+   "family": "mixed",
+   "output": "same",
+   "bitrate": "mid",
+   "frames": 1214,
+   "engine": 0.9934102141680395,
+   "b0": 0.13756177924217464,
+   "segments": 15,
+   "seconds": 25.855830708000003
+  }
+ ],
+ "misses": [
+  {
+   "edit": "E002",
+   "family": "grade",
+   "renderIn": 472,
+   "renderOut": 478,
+   "tags": [
+    "reencode",
+    "same",
+    "grade",
+    "short"
+   ],
+   "clipId": "A027",
+   "reason": "not found",
+   "predicted": "unmatched"
+  },
+  {
+   "edit": "E003",
+   "family": "captions",
+   "renderIn": 500,
+   "renderOut": 595,
+   "tags": [
+    "reencode",
+    "same",
+    "caption"
+   ],
+   "clipId": "A007",
+   "reason": "partly wrong",
+   "predicted": "A007 @170"
+  },
+  {
+   "edit": "E003",
+   "family": "captions",
+   "renderIn": 698,
+   "renderOut": 704,
+   "tags": [
+    "reencode",
+    "same",
+    "grade",
+    "caption",
+    "short"
+   ],
+   "clipId": "A031",
+   "reason": "not found",
+   "predicted": "unmatched"
+  },
+  {
+   "edit": "E005",
+   "family": "reframe",
+   "renderIn": 0,
+   "renderOut": 49,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe"
+   ],
+   "clipId": "A008",
+   "reason": "not found",
+   "predicted": "A007 @364"
+  },
+  {
+   "edit": "E005",
+   "family": "reframe",
+   "renderIn": 127,
+   "renderOut": 147,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "crop",
+    "short"
+   ],
+   "clipId": "A020",
+   "reason": "not found",
+   "predicted": "A020 @71"
+  },
+  {
+   "edit": "E005",
+   "family": "reframe",
+   "renderIn": 147,
+   "renderOut": 162,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "short"
+   ],
+   "clipId": "A016",
+   "reason": "not found",
+   "predicted": "A016 @567"
+  },
+  {
+   "edit": "E005",
+   "family": "reframe",
+   "renderIn": 899,
+   "renderOut": 908,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "crop",
+    "short"
+   ],
+   "clipId": "A016",
+   "reason": "not found",
+   "predicted": "A016 @294"
+  },
+  {
+   "edit": "E006",
+   "family": "retime",
+   "renderIn": 510,
+   "renderOut": 516,
+   "tags": [
+    "reencode",
+    "same",
+    "retime",
+    "short"
+   ],
+   "clipId": "A004",
+   "reason": "not found",
+   "predicted": "A004 @289"
+  },
+  {
+   "edit": "E006",
+   "family": "retime",
+   "renderIn": 1653,
+   "renderOut": 1659,
+   "tags": [
+    "reencode",
+    "same",
+    "retime",
+    "short"
+   ],
+   "clipId": "A009",
+   "reason": "not found",
+   "predicted": "A009 @96"
+  },
+  {
+   "edit": "E009",
+   "family": "mixed",
+   "renderIn": 64,
+   "renderOut": 124,
+   "tags": [
+    "reencode",
+    "up",
+    "crop",
+    "grade"
+   ],
+   "clipId": "A009",
+   "reason": "not found",
+   "predicted": "A009 @184"
+  },
+  {
+   "edit": "E009",
+   "family": "mixed",
+   "renderIn": 147,
+   "renderOut": 153,
+   "tags": [
+    "reencode",
+    "up",
+    "crop",
+    "grade",
+    "caption",
+    "short"
+   ],
+   "clipId": "A032",
+   "reason": "not found",
+   "predicted": "unmatched"
+  },
+  {
+   "edit": "E012",
+   "family": "captions",
+   "renderIn": 251,
+   "renderOut": 261,
+   "tags": [
+    "reencode",
+    "same",
+    "caption",
+    "short"
+   ],
+   "clipId": "A012",
+   "reason": "not found",
+   "predicted": "A012 @13"
+  },
+  {
+   "edit": "E013",
+   "family": "crop",
+   "renderIn": 882,
+   "renderOut": 901,
+   "tags": [
+    "reencode",
+    "same",
+    "crop",
+    "short"
+   ],
+   "clipId": "A017",
+   "reason": "not found",
+   "predicted": "A017 @438"
+  },
+  {
+   "edit": "E014",
+   "family": "reframe",
+   "renderIn": 615,
+   "renderOut": 637,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "short"
+   ],
+   "clipId": "A013",
+   "reason": "not found",
+   "predicted": "A013 @162"
+  },
+  {
+   "edit": "E014",
+   "family": "reframe",
+   "renderIn": 690,
+   "renderOut": 696,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "short"
+   ],
+   "clipId": "A013",
+   "reason": "not found",
+   "predicted": "A012 @123"
+  },
+  {
+   "edit": "E014",
+   "family": "reframe",
+   "renderIn": 969,
+   "renderOut": 986,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "short"
+   ],
+   "clipId": "A009",
+   "reason": "not found",
+   "predicted": "A009 @184"
+  },
+  {
+   "edit": "E014",
+   "family": "reframe",
+   "renderIn": 1270,
+   "renderOut": 1282,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "crop",
+    "short"
+   ],
+   "clipId": "A017",
+   "reason": "not found",
+   "predicted": "A017 @591"
+  },
+  {
+   "edit": "E019",
+   "family": "reencode",
+   "renderIn": 498,
+   "renderOut": 504,
+   "tags": [
+    "reencode",
+    "same",
+    "short"
+   ],
+   "clipId": "A021",
+   "reason": "not found",
+   "predicted": "A024 @203"
+  },
+  {
+   "edit": "E020",
+   "family": "grade",
+   "renderIn": 855,
+   "renderOut": 907,
+   "tags": [
+    "reencode",
+    "same",
+    "grade"
+   ],
+   "clipId": "A009",
+   "reason": "partly wrong",
+   "predicted": "A009 @164"
+  },
+  {
+   "edit": "E022",
+   "family": "crop",
+   "renderIn": 561,
+   "renderOut": 567,
+   "tags": [
+    "reencode",
+    "down",
+    "crop",
+    "short"
+   ],
+   "clipId": "A006",
+   "reason": "not found",
+   "predicted": "A006 @302"
+  },
+  {
+   "edit": "E022",
+   "family": "crop",
+   "renderIn": 1048,
+   "renderOut": 1061,
+   "tags": [
+    "reencode",
+    "down",
+    "crop",
+    "short"
+   ],
+   "clipId": "A007",
+   "reason": "not found",
+   "predicted": "unmatched"
+  },
+  {
+   "edit": "E022",
+   "family": "crop",
+   "renderIn": 1061,
+   "renderOut": 1114,
+   "tags": [
+    "reencode",
+    "down",
+    "crop"
+   ],
+   "clipId": "A009",
+   "reason": "not found",
+   "predicted": "A009 @269"
+  },
+  {
+   "edit": "E022",
+   "family": "crop",
+   "renderIn": 1499,
+   "renderOut": 1508,
+   "tags": [
+    "reencode",
+    "down",
+    "crop",
+    "short"
+   ],
+   "clipId": "A003",
+   "reason": "not found",
+   "predicted": "A003 @208"
+  },
+  {
+   "edit": "E023",
+   "family": "reframe",
+   "renderIn": 229,
+   "renderOut": 263,
+   "tags": [
+    "reencode",
+    "wide",
+    "reframe",
+    "crop"
+   ],
+   "clipId": "A018",
+   "reason": "not found",
+   "predicted": "A018 @92"
+  },
+  {
+   "edit": "E029",
+   "family": "grade",
+   "renderIn": 380,
+   "renderOut": 393,
+   "tags": [
+    "reencode",
+    "same",
+    "grade",
+    "short"
+   ],
+   "clipId": "A022",
+   "reason": "not found",
+   "predicted": "A022 @135"
+  },
+  {
+   "edit": "E030",
+   "family": "captions",
+   "renderIn": 171,
+   "renderOut": 177,
+   "tags": [
+    "reencode",
+    "up",
+    "caption",
+    "short"
+   ],
+   "clipId": "A007",
+   "reason": "not found",
+   "predicted": "unmatched"
+  },
+  {
+   "edit": "E030",
+   "family": "captions",
+   "renderIn": 995,
+   "renderOut": 1001,
+   "tags": [
+    "reencode",
+    "up",
+    "caption",
+    "short"
+   ],
+   "clipId": "A006",
+   "reason": "not found",
+   "predicted": "A005 @269"
+  },
+  {
+   "edit": "E030",
+   "family": "captions",
+   "renderIn": 1522,
+   "renderOut": 1528,
+   "tags": [
+    "reencode",
+    "up",
+    "short"
+   ],
+   "clipId": "A004",
+   "reason": "not found",
+   "predicted": "A004 @291"
+  },
+  {
+   "edit": "E031",
+   "family": "crop",
+   "renderIn": 186,
+   "renderOut": 226,
+   "tags": [
+    "reencode",
+    "down",
+    "crop"
+   ],
+   "clipId": "A027",
+   "reason": "partly wrong",
+   "predicted": "A027 @271"
+  },
+  {
+   "edit": "E031",
+   "family": "crop",
+   "renderIn": 641,
+   "renderOut": 650,
+   "tags": [
+    "reencode",
+    "down",
+    "crop",
+    "short"
+   ],
+   "clipId": "A014",
+   "reason": "not found",
+   "predicted": "unmatched"
+  },
+  {
+   "edit": "E031",
+   "family": "crop",
+   "renderIn": 808,
+   "renderOut": 816,
+   "tags": [
+    "reencode",
+    "down",
+    "crop",
+    "short"
+   ],
+   "clipId": "A005",
+   "reason": "partly wrong",
+   "predicted": "A005 @69"
+  },
+  {
+   "edit": "E031",
+   "family": "crop",
+   "renderIn": 816,
+   "renderOut": 822,
+   "tags": [
+    "reencode",
+    "down",
+    "crop",
+    "short"
+   ],
+   "clipId": "A030",
+   "reason": "not found",
+   "predicted": "A030 @134"
+  },
+  {
+   "edit": "E033",
+   "family": "retime",
+   "renderIn": 0,
+   "renderOut": 12,
+   "tags": [
+    "reencode",
+    "same",
+    "retime",
+    "short"
+   ],
+   "clipId": "A013",
+   "reason": "partly wrong",
+   "predicted": "A013 @220"
+  },
+  {
+   "edit": "E033",
+   "family": "retime",
+   "renderIn": 813,
+   "renderOut": 830,
+   "tags": [
+    "reencode",
+    "same",
+    "retime",
+    "short"
+   ],
+   "clipId": "A001",
+   "reason": "partly wrong",
+   "predicted": "A001 @86"
+  },
+  {
+   "edit": "E033",
+   "family": "retime",
+   "renderIn": 1015,
+   "renderOut": 1041,
+   "tags": [
+    "reencode",
+    "same"
+   ],
+   "clipId": "A007",
+   "reason": "not found",
+   "predicted": "A007 @311"
+  },
+  {
+   "edit": "E033",
+   "family": "retime",
+   "renderIn": 1041,
+   "renderOut": 1049,
+   "tags": [
+    "reencode",
+    "same",
+    "retime",
+    "short"
+   ],
+   "clipId": "A006",
+   "reason": "not found",
+   "predicted": "A007 @325"
+  },
+  {
+   "edit": "E035",
+   "family": "slugs",
+   "renderIn": 148,
+   "renderOut": 167,
+   "tags": [
+    "reencode",
+    "down",
+    "grade",
+    "short"
+   ],
+   "clipId": "A011",
+   "reason": "not found",
+   "predicted": "A011 @137"
+  },
+  {
+   "edit": "E036",
+   "family": "mixed",
+   "renderIn": 353,
+   "renderOut": 370,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "grade",
+    "short"
+   ],
+   "clipId": "A027",
+   "reason": "not found",
+   "predicted": "unmatched"
+  },
+  {
+   "edit": "E036",
+   "family": "mixed",
+   "renderIn": 395,
+   "renderOut": 416,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "short"
+   ],
+   "clipId": "A013",
+   "reason": "partly wrong",
+   "predicted": "A012 @168"
+  },
+  {
+   "edit": "E036",
+   "family": "mixed",
+   "renderIn": 416,
+   "renderOut": 428,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "crop",
+    "short"
+   ],
+   "clipId": "A011",
+   "reason": "not found",
+   "predicted": "A011 @94"
+  },
+  {
+   "edit": "E036",
+   "family": "mixed",
+   "renderIn": 463,
+   "renderOut": 478,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "crop",
+    "short"
+   ],
+   "clipId": "A009",
+   "reason": "not found",
+   "predicted": "A009 @321"
+  },
+  {
+   "edit": "E039",
+   "family": "captions",
+   "renderIn": 594,
+   "renderOut": 600,
+   "tags": [
+    "reencode",
+    "up",
+    "grade",
+    "caption",
+    "short"
+   ],
+   "clipId": "A007",
+   "reason": "not found",
+   "predicted": "A007 @302"
+  },
+  {
+   "edit": "E040",
+   "family": "crop",
+   "renderIn": 0,
+   "renderOut": 13,
+   "tags": [
+    "reencode",
+    "same",
+    "crop",
+    "short"
+   ],
+   "clipId": "A014",
+   "reason": "not found",
+   "predicted": "unmatched"
+  },
+  {
+   "edit": "E040",
+   "family": "crop",
+   "renderIn": 198,
+   "renderOut": 205,
+   "tags": [
+    "reencode",
+    "same",
+    "crop",
+    "short"
+   ],
+   "clipId": "A007",
+   "reason": "not found",
+   "predicted": "A007 @185"
+  },
+  {
+   "edit": "E041",
+   "family": "reframe",
+   "renderIn": 693,
+   "renderOut": 708,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "crop",
+    "short"
+   ],
+   "clipId": "A009",
+   "reason": "not found",
+   "predicted": "A009 @34"
+  },
+  {
+   "edit": "E043",
+   "family": "dissolve",
+   "renderIn": 183,
+   "renderOut": 189,
+   "tags": [
+    "reencode",
+    "same",
+    "short"
+   ],
+   "clipId": "A028",
+   "reason": "not found",
+   "predicted": "unmatched"
+  },
+  {
+   "edit": "E043",
+   "family": "dissolve",
+   "renderIn": 1352,
+   "renderOut": 1363,
+   "tags": [
+    "reencode",
+    "same",
+    "short",
+    "dissolve"
+   ],
+   "clipId": "A009",
+   "reason": "not found",
+   "predicted": "A009 @143"
+  },
+  {
+   "edit": "E045",
+   "family": "mixed",
+   "renderIn": 0,
+   "renderOut": 14,
+   "tags": [
+    "slug",
+    "unknown_stock"
+   ],
+   "clipId": null,
+   "reason": "falsely linked",
+   "predicted": "A011 @191"
+  },
+  {
+   "edit": "E045",
+   "family": "mixed",
+   "renderIn": 14,
+   "renderOut": 23,
+   "tags": [
+    "reencode",
+    "down",
+    "crop",
+    "grade",
+    "short"
+   ],
+   "clipId": "A018",
+   "reason": "not found",
+   "predicted": "A018 @311"
+  },
+  {
+   "edit": "E046",
+   "family": "reencode",
+   "renderIn": 0,
+   "renderOut": 7,
+   "tags": [
+    "reencode",
+    "down",
+    "short"
+   ],
+   "clipId": "A006",
+   "reason": "not found",
+   "predicted": "A007 @53"
+  },
+  {
+   "edit": "E049",
+   "family": "crop",
+   "renderIn": 136,
+   "renderOut": 145,
+   "tags": [
+    "reencode",
+    "down",
+    "crop",
+    "short"
+   ],
+   "clipId": "A022",
+   "reason": "not found",
+   "predicted": "A022 @360"
+  },
+  {
+   "edit": "E049",
+   "family": "crop",
+   "renderIn": 217,
+   "renderOut": 225,
+   "tags": [
+    "reencode",
+    "down",
+    "crop",
+    "short"
+   ],
+   "clipId": "A017",
+   "reason": "not found",
+   "predicted": "unmatched"
+  },
+  {
+   "edit": "E049",
+   "family": "crop",
+   "renderIn": 1278,
+   "renderOut": 1284,
+   "tags": [
+    "reencode",
+    "down",
+    "crop",
+    "short"
+   ],
+   "clipId": "A028",
+   "reason": "not found",
+   "predicted": "A028 @549"
+  },
+  {
+   "edit": "E049",
+   "family": "crop",
+   "renderIn": 1692,
+   "renderOut": 1700,
+   "tags": [
+    "reencode",
+    "down",
+    "crop",
+    "short"
+   ],
+   "clipId": "A022",
+   "reason": "not found",
+   "predicted": "unmatched"
+  },
+  {
+   "edit": "E050",
+   "family": "reframe",
+   "renderIn": 21,
+   "renderOut": 27,
+   "tags": [
+    "reencode",
+    "wide",
+    "reframe",
+    "short"
+   ],
+   "clipId": "A005",
+   "reason": "not found",
+   "predicted": "A005 @127"
+  },
+  {
+   "edit": "E050",
+   "family": "reframe",
+   "renderIn": 675,
+   "renderOut": 705,
+   "tags": [
+    "reencode",
+    "wide",
+    "reframe",
+    "crop"
+   ],
+   "clipId": "A005",
+   "reason": "not found",
+   "predicted": "A005 @10"
+  },
+  {
+   "edit": "E052",
+   "family": "dissolve",
+   "renderIn": 532,
+   "renderOut": 547,
+   "tags": [
+    "reencode",
+    "same",
+    "short",
+    "dissolve"
+   ],
+   "clipId": "A007",
+   "reason": "not found",
+   "predicted": "A008 @34"
+  },
+  {
+   "edit": "E053",
+   "family": "slugs",
+   "renderIn": 982,
+   "renderOut": 989,
+   "tags": [
+    "reencode",
+    "same",
+    "short"
+   ],
+   "clipId": "A006",
+   "reason": "not found",
+   "predicted": "A008 @282"
+  },
+  {
+   "edit": "E054",
+   "family": "mixed",
+   "renderIn": 136,
+   "renderOut": 151,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "crop",
+    "grade",
+    "caption",
+    "short",
+    "dissolve"
+   ],
+   "clipId": "A031",
+   "reason": "not found",
+   "predicted": "A031 @9"
+  },
+  {
+   "edit": "E054",
+   "family": "mixed",
+   "renderIn": 211,
+   "renderOut": 228,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "grade",
+    "short"
+   ],
+   "clipId": "A031",
+   "reason": "not found",
+   "predicted": "A031 @122"
+  },
+  {
+   "edit": "E054",
+   "family": "mixed",
+   "renderIn": 228,
+   "renderOut": 249,
+   "tags": [
+    "reencode",
+    "vertical",
+    "retime",
+    "reframe",
+    "crop",
+    "grade",
+    "short",
+    "dissolve"
+   ],
+   "clipId": "A011",
+   "reason": "partly wrong",
+   "predicted": "A011 @185"
+  },
+  {
+   "edit": "E054",
+   "family": "mixed",
+   "renderIn": 240,
+   "renderOut": 375,
+   "tags": [
+    "reencode",
+    "vertical",
+    "retime",
+    "reframe",
+    "crop",
+    "grade",
+    "caption",
+    "dissolve"
+   ],
+   "clipId": "A017",
+   "reason": "partly wrong",
+   "predicted": "A017 @329"
+  },
+  {
+   "edit": "E054",
+   "family": "mixed",
+   "renderIn": 730,
+   "renderOut": 787,
+   "tags": [
+    "reencode",
+    "vertical",
+    "retime",
+    "reframe",
+    "grade",
+    "dissolve"
+   ],
+   "clipId": "A006",
+   "reason": "partly wrong",
+   "predicted": "A006 @306"
+  },
+  {
+   "edit": "E054",
+   "family": "mixed",
+   "renderIn": 842,
+   "renderOut": 851,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "crop",
+    "short"
+   ],
+   "clipId": "A002",
+   "reason": "not found",
+   "predicted": "A002 @347"
+  },
+  {
+   "edit": "E054",
+   "family": "mixed",
+   "renderIn": 873,
+   "renderOut": 879,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "grade",
+    "short"
+   ],
+   "clipId": "A006",
+   "reason": "not found",
+   "predicted": "unmatched"
+  },
+  {
+   "edit": "E054",
+   "family": "mixed",
+   "renderIn": 1020,
+   "renderOut": 1027,
+   "tags": [
+    "reencode",
+    "vertical",
+    "retime",
+    "reframe",
+    "crop",
+    "caption",
+    "short"
+   ],
+   "clipId": "A002",
+   "reason": "not found",
+   "predicted": "A002 @157"
+  },
+  {
+   "edit": "E054",
+   "family": "mixed",
+   "renderIn": 1401,
+   "renderOut": 1407,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "crop",
+    "grade",
+    "short"
+   ],
+   "clipId": "A008",
+   "reason": "not found",
+   "predicted": "A009 @42"
+  },
+  {
+   "edit": "E054",
+   "family": "mixed",
+   "renderIn": 1453,
+   "renderOut": 1497,
+   "tags": [
+    "reencode",
+    "vertical",
+    "retime",
+    "reframe",
+    "crop"
+   ],
+   "clipId": "A029",
+   "reason": "partly wrong",
+   "predicted": "A029 @571"
+  },
+  {
+   "edit": "E054",
+   "family": "mixed",
+   "renderIn": 1644,
+   "renderOut": 1650,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "crop",
+    "caption",
+    "short"
+   ],
+   "clipId": "A008",
+   "reason": "not found",
+   "predicted": "A008 @161"
+  },
+  {
+   "edit": "E055",
+   "family": "reencode",
+   "renderIn": 243,
+   "renderOut": 249,
+   "tags": [
+    "reencode",
+    "same",
+    "short"
+   ],
+   "clipId": "A004",
+   "reason": "not found",
+   "predicted": "A004 @326"
+  },
+  {
+   "edit": "E059",
+   "family": "reframe",
+   "renderIn": 184,
+   "renderOut": 190,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "crop",
+    "short"
+   ],
+   "clipId": "A006",
+   "reason": "not found",
+   "predicted": "A008 @387"
+  },
+  {
+   "edit": "E059",
+   "family": "reframe",
+   "renderIn": 190,
+   "renderOut": 199,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "crop",
+    "short"
+   ],
+   "clipId": "A015",
+   "reason": "not found",
+   "predicted": "A015 @192"
+  },
+  {
+   "edit": "E059",
+   "family": "reframe",
+   "renderIn": 244,
+   "renderOut": 250,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "crop",
+    "short"
+   ],
+   "clipId": "A031",
+   "reason": "not found",
+   "predicted": "A031 @95"
+  },
+  {
+   "edit": "E059",
+   "family": "reframe",
+   "renderIn": 335,
+   "renderOut": 443,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "crop"
+   ],
+   "clipId": "A009",
+   "reason": "partly wrong",
+   "predicted": "A009 @214"
+  },
+  {
+   "edit": "E059",
+   "family": "reframe",
+   "renderIn": 585,
+   "renderOut": 614,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "crop"
+   ],
+   "clipId": "A007",
+   "reason": "not found",
+   "predicted": "A008 @19"
+  },
+  {
+   "edit": "E059",
+   "family": "reframe",
+   "renderIn": 614,
+   "renderOut": 629,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "crop",
+    "short"
+   ],
+   "clipId": "A002",
+   "reason": "not found",
+   "predicted": "A002 @123"
+  },
+  {
+   "edit": "E059",
+   "family": "reframe",
+   "renderIn": 742,
+   "renderOut": 748,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "crop",
+    "short"
+   ],
+   "clipId": "A017",
+   "reason": "not found",
+   "predicted": "A017 @393"
+  },
+  {
+   "edit": "E059",
+   "family": "reframe",
+   "renderIn": 856,
+   "renderOut": 862,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "short"
+   ],
+   "clipId": "A031",
+   "reason": "not found",
+   "predicted": "A022 @168"
+  },
+  {
+   "edit": "E059",
+   "family": "reframe",
+   "renderIn": 1006,
+   "renderOut": 1023,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "crop",
+    "short"
+   ],
+   "clipId": "A022",
+   "reason": "not found",
+   "predicted": "A022 @319"
+  },
+  {
+   "edit": "E059",
+   "family": "reframe",
+   "renderIn": 1023,
+   "renderOut": 1029,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "crop",
+    "short"
+   ],
+   "clipId": "A022",
+   "reason": "not found",
+   "predicted": "A022 @135"
+  },
+  {
+   "edit": "E059",
+   "family": "reframe",
+   "renderIn": 1184,
+   "renderOut": 1190,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "crop",
+    "short"
+   ],
+   "clipId": "A005",
+   "reason": "not found",
+   "predicted": "A005 @17"
+  },
+  {
+   "edit": "E059",
+   "family": "reframe",
+   "renderIn": 1190,
+   "renderOut": 1197,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "short"
+   ],
+   "clipId": "A015",
+   "reason": "not found",
+   "predicted": "A008 @578"
+  },
+  {
+   "edit": "E059",
+   "family": "reframe",
+   "renderIn": 1268,
+   "renderOut": 1283,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "crop",
+    "short"
+   ],
+   "clipId": "A016",
+   "reason": "not found",
+   "predicted": "A015 @422"
+  },
+  {
+   "edit": "E059",
+   "family": "reframe",
+   "renderIn": 1283,
+   "renderOut": 1295,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe",
+    "crop",
+    "short"
+   ],
+   "clipId": "A009",
+   "reason": "not found",
+   "predicted": "A009 @182"
+  },
+  {
+   "edit": "E059",
+   "family": "reframe",
+   "renderIn": 1474,
+   "renderOut": 1520,
+   "tags": [
+    "reencode",
+    "vertical",
+    "reframe"
+   ],
+   "clipId": "A031",
+   "reason": "not found",
+   "predicted": "A031 @66"
+  },
+  {
+   "edit": "E060",
+   "family": "retime",
+   "renderIn": 1585,
+   "renderOut": 1591,
+   "tags": [
+    "reencode",
+    "same",
+    "retime",
+    "short"
+   ],
+   "clipId": "A008",
+   "reason": "not found",
+   "predicted": "A008 @294"
+  },
+  {
+   "edit": "E060",
+   "family": "retime",
+   "renderIn": 1591,
+   "renderOut": 1640,
+   "tags": [
+    "reencode",
+    "same",
+    "retime"
+   ],
+   "clipId": "A011",
+   "reason": "partly wrong",
+   "predicted": "A011 @212"
+  },
+  {
+   "edit": "E060",
+   "family": "retime",
+   "renderIn": 1640,
+   "renderOut": 1658,
+   "tags": [
+    "reencode",
+    "same",
+    "retime",
+    "short"
+   ],
+   "clipId": "A011",
+   "reason": "not found",
+   "predicted": "A011 @227"
+  },
+  {
+   "edit": "E060",
+   "family": "retime",
+   "renderIn": 1698,
+   "renderOut": 1708,
+   "tags": [
+    "reencode",
+    "same",
+    "retime",
+    "short"
+   ],
+   "clipId": "A004",
+   "reason": "partly wrong",
+   "predicted": "A004 @300"
+  },
+  {
+   "edit": "E063",
+   "family": "mixed",
+   "renderIn": 306,
+   "renderOut": 316,
+   "tags": [
+    "reencode",
+    "same",
+    "crop",
+    "grade",
+    "short",
+    "dissolve"
+   ],
+   "clipId": "A030",
+   "reason": "not found",
+   "predicted": "A030 @304"
+  }
+ ]
+}
